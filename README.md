@@ -1,98 +1,212 @@
-# Petal & Pin ♡ — Frontend-Only E-commerce Demo
+# Petal & Pin ♡
 
-Petal & Pin is a React storefront for jewellery and fashion accessories. This project uses **frontend-only demo authentication and browser storage**. It does not require a backend, API server or database server.
+**Little details, lovely feelings.**
 
-## Run in VS Code
+Petal & Pin is a React-based e-commerce storefront for minimal jewellery and fashion accessories. This project is built with React, Vite, React Router, and browser storage.
 
-Requirements: Node.js 20+ and npm.
+> **Project type:** Frontend-only demonstration  
+> **Deployment:** Vercel (static frontend)  
+> **Node.js:** 20 or later
+
+## Features
+
+### Customer
+- Register, sign in, and sign out
+- Browse products, search, filter by category, and sort
+- View product details and image galleries
+- Manage cart and wishlist
+- Complete a demo checkout
+- View order history and eligible order details
+- Manage profile and delivery information
+
+### Admin
+- Separate admin sign-in page at `/admin-login`
+- Dashboard overview for products, customers, orders, and demo sales
+- Add, edit, and delete products
+- Manage product availability, stock, categories, and product details
+- Upload and manage multiple product images
+- View customers and their order history
+- Update demo order statuses
+
+### Catalogue
+- 250 products across 10 categories
+- Unique local product image paths in the supplied catalogue
+
+## Tech Stack
+
+- React 18
+- Vite 6
+- React Router
+- Context API
+- JavaScript
+- CSS
+- `localStorage` for demo account/session and store data
+- IndexedDB for uploaded product image files
+
+## Run Locally
+
+### 1. Requirements
+
+Install:
+- Node.js 20+
+- npm
+
+### 2. Download and open the project
+
+Open the `petal-and-pin-react` project folder in VS Code or a terminal.
+
+### 3. Install dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-Open the Vite URL shown in the terminal (normally `http://localhost:5173`).
+Open the local URL printed by Vite (usually `http://localhost:5173`).
 
-Create a production build:
-
-```bash
-npm run build
-```
-
-Run the project checks:
+### 5. Run project checks
 
 ```bash
 npm run check:all
 ```
 
-## Demo sign-in
+### 6. Create a production build
 
-- Customer: create an account from `/account` and sign in.
-- Administrator: open `/admin-login`.
+```bash
+npm run build
+```
 
-The demo administrator credentials are documented in `DEMO_ADMIN_CREDENTIALS.md` for local development. They are also configured in `src/config/demoAuth.js` so they can be changed in one place.
+The production files are generated in the `dist/` directory.
 
-**Security warning:** this is a portfolio/demo implementation, not secure authentication. The admin credentials and frontend role checks are shipped to the browser and can be inspected or modified by a user. Customer passwords are SHA-256 digests in localStorage, but client-side hashing does not make this production-grade authentication. Do not use real customer data or real passwords. Use a trusted backend and server-side authorization for a live store.
+To preview the production build locally:
 
-## Included functionality
+```bash
+npm run preview
+```
 
-### Customer experience
-- Customer registration with name, email, password and confirmation.
-- Duplicate email prevention, validation and password visibility controls.
-- Sign in, persistent browser demo session and logout.
-- Per-customer cart and wishlist storage.
-- Product browsing, product details, search, category filtering and sorting.
-- Demo checkout, stock deduction, order confirmation and order history.
-- Profile details and delivery address.
-- Eligible order cancellation restores stock.
+## Deploy to Vercel
 
-### Administrator experience
-- Separate `/admin-login` route; no Admin link in the normal storefront navigation.
-- Overview statistics: products, customers, orders and sales.
-- Recent orders and best-selling products based on demo order history.
-- Add, edit, delete and availability controls for products.
-- Product details, category, price, description, stock, new-arrival and bestseller flags.
-- Multi-image product galleries, image preview, primary image selection and image removal.
-- Product photos stored as Blob records in IndexedDB; product records and metadata stored in localStorage.
-- Customer list, customer account enable/disable and customer order history.
-- Demo order status management.
-- Reset demo data control.
+This is a Vite frontend project and can be deployed to Vercel as a static site. No backend environment variables are required for the current demo.
 
-### Browser storage
-- `localStorage`: demo users, active demo session, product metadata, cart, wishlist and orders.
-- `IndexedDB`: uploaded product image blobs. This avoids placing large image data in localStorage.
-- Existing 250-product catalogue and 250 unique local product images are retained.
-- Uploaded photos remain in the same browser and origin. Clearing browser site data or using another browser/device will remove or hide demo data.
+### Option A: Deploy using GitHub (recommended)
 
-## Project structure
+1. Extract the project ZIP.
+2. Create a GitHub repository and upload/push the project files.
+3. Sign in to [Vercel](https://vercel.com/).
+4. Select **Add New → Project**.
+5. Import your GitHub repository.
+6. Configure the project:
+
+   | Setting | Value |
+   |---|---|
+   | Framework Preset | Vite |
+   | Root Directory | `petal-and-pin-react` if the project is inside that subfolder; otherwise `.` |
+   | Build Command | `npm run build` |
+   | Output Directory | `dist` |
+   | Install Command | `npm install` |
+
+7. Select **Deploy**.
+8. When deployment finishes, open the Vercel URL to test the website.
+
+If you place the contents of `petal-and-pin-react` directly at the root of your GitHub repository, set **Root Directory** to `.`.
+
+### Option B: Deploy using the Vercel CLI
+
+Install the Vercel CLI and deploy from the project directory:
+
+```bash
+npm install -g vercel
+vercel
+```
+
+Follow the prompts. For a production deployment, run:
+
+```bash
+vercel --prod
+```
+
+### React Router refresh support
+
+The project includes a `vercel.json` rewrite so routes such as `/account`, `/shop`, and `/admin-login` resolve through the React application when opened directly or refreshed.
+
+If your project does not already contain `vercel.json`, create it in the project root with:
+
+```json
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
+```
+
+Commit and redeploy after adding or changing this file.
+
+## Demo Sign-in
+
+- Customer: register through the account page at `/account`.
+- Admin: open `/admin-login`.
+- The demo admin login details are provided in `DEMO_ADMIN_CREDENTIALS.md` in the project.
+
+Do not use the demo credentials as real production credentials.
+
+## Important Demo and Security Limitations
+
+This project is intentionally frontend-only. It does **not** include a backend, API server, or database server.
+
+- Demo users, sessions, carts, wishlists, product metadata, and orders are stored in the browser's `localStorage`.
+- Admin-uploaded product images are stored in the browser's IndexedDB.
+- Browser-stored data belongs to that browser profile and website origin. It is not automatically shared between devices or browsers.
+- Clearing browser site data can remove locally stored demo data and uploaded images.
+- The demo admin credentials and role checks are part of the frontend code and can be inspected or modified by visitors.
+- Client-side password hashing is not a substitute for secure server-side authentication.
+- This demo does not provide real payment processing, email notifications, shipping integration, or shared inventory management.
+
+**Do not use this frontend-only demo to process real customer accounts, passwords, payments, or orders.** Before launching a real online store, add a backend with server-side authentication and authorization, secure password hashing, a database, validation, and a payment provider.
+
+## Project Structure
 
 ```text
 petal-and-pin-react/
 ├── public/
-│   └── assets/                 # Original storefront and product imagery
-├── scripts/                    # Catalogue, image and frontend checks
+│   └── assets/                 # Storefront and product images
+├── scripts/                    # Project and catalogue validation scripts
 ├── src/
-│   ├── components/              # Storefront UI and SmartImage
-│   ├── config/
-│   │   └── demoAuth.js          # Demo admin credentials (developer config)
-│   ├── context/
-│   │   └── StoreContext.jsx     # Browser-persisted store state and demo roles
-│   ├── data/
-│   │   └── products.json        # Original 250-product catalogue
-│   ├── pages/                   # Customer and admin pages
-│   ├── utils/
-│   │   ├── imageStore.js        # IndexedDB product image storage
-│   │   └── storage.js           # localStorage helpers
+│   ├── components/              # Reusable UI components
+│   ├── config/                  # Demo configuration
+│   ├── context/                 # Global store and demo authentication state
+│   ├── data/                    # Product catalogue
+│   ├── pages/                   # Store, account, and admin pages
+│   ├── styles/                  # Application styles
+│   ├── utils/                   # Browser storage and image helpers
 │   ├── App.jsx
 │   └── main.jsx
 ├── DEMO_ADMIN_CREDENTIALS.md
 ├── package.json
+├── vercel.json
 └── vite.config.js
 ```
 
-## Important limitations
+## Available Scripts
 
-- This is a frontend-only demo. Browser storage is local to the current browser profile and origin.
-- Role checks, demo admin credentials and customer account records are not protected from someone who can inspect or modify browser code/storage.
-- There is no real payment gateway, email, shipping provider, server inventory locking or multi-device synchronization.
-- Use a backend with server-side authentication, authorization, password hashing, validation and a real database before accepting real customers or payments.
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Build the production frontend |
+| `npm run preview` | Preview the production build locally |
+| `npm run check:data` | Validate the product catalogue |
+| `npm run check:project` | Check project structure and routes |
+| `npm run check:images` | Check product image uniqueness |
+| `npm run check:frontend` | Check frontend-only demo configuration |
+| `npm run check:all` | Run all project checks |
+
+---
+
+Made with ♡ for **Petal & Pin**.
