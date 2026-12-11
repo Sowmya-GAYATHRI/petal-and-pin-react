@@ -1,0 +1,8 @@
+{
+  "products": 250,
+  "imagePaths": 250,
+  "uniqueSha256": 250,
+  "missingOrDuplicatePathOrFileFailures": [],
+  "perceptualThreshold": 4,
+  "similarPairsFlagged": []
+}

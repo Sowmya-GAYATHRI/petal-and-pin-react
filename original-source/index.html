@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Petal & Pin — little details, lovely feelings. Shop minimal jewellery and accessories.">
+<title>Petal & Pin ♡ | Little details, lovely feelings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="announcement">A little treat for you — enjoy 10% off your first order with <b>HELLO10</b> ♡</div>
+<header class="site-header">
+  <button class="menu-toggle" aria-label="Open menu" id="menuToggle">☰</button>
+  <a class="brand" href="index.html">Petal <span>&</span> Pin <i>♡</i></a>
+  <nav id="mainNav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#new">New Arrivals</a><a href="#categories">Categories</a></nav>
+  <div class="header-actions"><button id="searchToggle" aria-label="Search">⌕</button><a href="#wishlist" aria-label="Wishlist">♡ <small id="wishCount">0</small></a><a href="#account" aria-label="Account">♙</a><a href="#cart" aria-label="Cart">♧ <small id="cartCount">0</small></a></div>
+</header>
+<main id="app">
+<section class="hero" id="home"><div class="hero-copy"><p class="eyebrow">A LITTLE SOMETHING LOVELY</p><h1>Tiny details that make you <em>feel like you.</em></h1><p>Discover beautiful minimal jewellery and little accessories that make every outfit special.</p><div class="hero-buttons"><a class="btn primary" href="#shop">Shop the Collection</a><a class="btn outline" href="#new">Explore New Arrivals</a></div><div class="hero-note">Made for your everyday magic <span>✿</span></div></div><div class="hero-art"><div class="art-circle"></div><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85" alt="Delicate gold jewellery arranged on a soft pastel background"><span class="floating-tag">little things<br>♡ big joy</span></div></section>
+<div class="ticker"><div>♡ LITTLE DETAILS · LOVELY FEELINGS · EVERYDAY MAGIC · MADE TO BE YOURS · &nbsp; ♡ LITTLE DETAILS · LOVELY FEELINGS · EVERYDAY MAGIC · MADE TO BE YOURS ·</div></div>
+<section class="section" id="categories"><div class="section-heading"><p class="eyebrow">FIND YOUR FAVOURITE</p><h2>Shop by <em>category</em></h2><p>Little treasures for every version of you.</p></div><div class="category-grid" id="categoryGrid"></div></section>
+<section class="section tinted" id="new"><div class="section-heading"><p class="eyebrow">JUST DROPPED</p><h2>New <em>arrivals</em></h2><p>Fresh little favourites to fall in love with.</p></div><div class="product-grid" id="newGrid"></div></section>
+<section class="section" id="shop"><div class="section-heading"><p class="eyebrow">THE PETAL & PIN EDIT</p><h2>Our <em>favourites</em></h2><p>Pieces you'll reach for, again and again.</p></div><div class="shop-tools"><input id="searchInput" placeholder="Search your little favourite..." aria-label="Search products"><select id="categoryFilter"><option value="">All categories</option></select><select id="sortSelect"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="rating">Top rated</option></select></div><div class="product-grid" id="productGrid"></div><button class="btn outline load-more" id="loadMore">Load more lovely things</button></section>
+<section class="best-banner"><div><p class="eyebrow">A NOTE FROM US</p><h2>Why you'll love<br><em>shopping small.</em></h2><p>Thoughtful details, gift-ready packaging, and pieces picked to make the everyday feel special.</p><a href="#shop" class="btn primary">Find your little joy</a></div><div class="benefits"><article>♡<h3>Thoughtfully picked</h3><p>Little details, lovely quality.</p></article><article>✿<h3>Gift-ready always</h3><p>Pretty packaging with every order.</p></article><article>☼<h3>Made for everyday</h3><p>Easy pieces you'll love to wear.</p></article></div></section>
+<section class="newsletter"><p class="eyebrow">A LITTLE LOVE IN YOUR INBOX</p><h2>Stay in the <em>loop.</em></h2><p>New drops, sweet surprises and 10% off your first order.</p><form id="newsletterForm"><input type="email" required placeholder="Your email address"><button class="btn primary">Count me in ♡</button></form><small id="newsletterMsg"></small></section>
+</main>
+<footer><a class="brand" href="#home">Petal <span>&</span> Pin <i>♡</i></a><p>Little details, lovely feelings.</p><div><a href="#shop">Shop</a><a href="#account">My account</a><a href="#wishlist">Wishlist</a><a href="#cart">Cart</a></div><small>© 2026 Petal & Pin. Made with a little love ♡</small></footer>
+<div class="search-panel" id="searchPanel"><input id="quickSearch" placeholder="What are you looking for?"><button id="closeSearch">✕</button></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/products.js"></script><script src="js/app.js"></script>
+</body></html>

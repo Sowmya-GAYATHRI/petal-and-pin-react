@@ -1,0 +1,5 @@
+import { Link } from 'react-router-dom';
+import SectionHeading from '../components/SectionHeading';
+import ProductCard from '../components/ProductCard';
+import { useStore } from '../context/StoreContext';
+export default function Wishlist(){const {products,wishlist,moveWishToCart}=useStore();const saved=products.filter(p=>wishlist.includes(p.id));return <section className="section page-section"><SectionHeading eyebrow="SAVED WITH LOVE" title="Your" accent="wishlist" description="A little collection of pieces you've fallen for."/>{saved.length?<><div className="product-grid">{saved.map((p,i)=><div className="wish-item" key={p.id}><ProductCard product={p} index={i}/><button className="btn outline full move-btn" onClick={()=>moveWishToCart(p.id)}>Move to bag ♡</button></div>)}</div></>:<div className="empty-card"><div className="empty-icon">♡</div><h2>Your wishlist is waiting.</h2><p>Tap the heart on anything you love to save it here.</p><Link className="btn primary" to="/shop">Explore the collection</Link></div>}</section>}

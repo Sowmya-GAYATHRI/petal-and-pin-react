@@ -1,0 +1,5752 @@
+[
+  {
+    "id": "EA001",
+    "name": "Pearl Bow Drops",
+    "category": "Earrings",
+    "price": 299,
+    "description": "Pearl Bow Drops pairs gold tones with gold-plated alloy for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-EA001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-EA001.webp"
+    ],
+    "imageAlt": "Pearl Bow Drops — unique product photograph"
+  },
+  {
+    "id": "EA002",
+    "name": "Golden Huggie Hoops",
+    "category": "Earrings",
+    "price": 349,
+    "description": "Golden Huggie Hoops pairs blush pink tones with stainless steel for a geometric finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Geometric",
+    "images": [
+      "/assets/products/catalogue-EA002.webp"
+    ],
+    "imageAlt": "Golden Huggie Hoops — unique product photograph"
+  },
+  {
+    "id": "EA003",
+    "name": "Rose Quartz Studs",
+    "category": "Earrings",
+    "price": 399,
+    "description": "Rose Quartz Studs pairs pearl white tones with faux pearl for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-EA003.webp"
+    ],
+    "imageAlt": "Rose Quartz Studs — unique product photograph"
+  },
+  {
+    "id": "EA004",
+    "name": "Daisy Cluster Earrings",
+    "category": "Earrings",
+    "price": 449,
+    "description": "Daisy Cluster Earrings pairs lavender tones with satin for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-EA004.webp"
+    ],
+    "imageAlt": "Daisy Cluster Earrings — unique product photograph"
+  },
+  {
+    "id": "EA005",
+    "name": "Crystal Teardrop Drops",
+    "category": "Earrings",
+    "price": 499,
+    "description": "Crystal Teardrop Drops pairs rose gold tones with acrylic for a bow finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Bow",
+    "images": [
+      "/assets/products/catalogue-EA005.webp"
+    ],
+    "imageAlt": "Crystal Teardrop Drops — unique product photograph"
+  },
+  {
+    "id": "EA006",
+    "name": "Tiny Heart Studs",
+    "category": "Earrings",
+    "price": 549,
+    "description": "Tiny Heart Studs pairs gold tones with gold-plated alloy for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-EA006.webp"
+    ],
+    "imageAlt": "Tiny Heart Studs — unique product photograph"
+  },
+  {
+    "id": "EA007",
+    "name": "Moonstone Dangles",
+    "category": "Earrings",
+    "price": 599,
+    "description": "Moonstone Dangles pairs blush pink tones with stainless steel for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-EA007.webp"
+    ],
+    "imageAlt": "Moonstone Dangles — unique product photograph"
+  },
+  {
+    "id": "EA008",
+    "name": "Butterfly Pearl Drops",
+    "category": "Earrings",
+    "price": 649,
+    "description": "Butterfly Pearl Drops pairs pearl white tones with faux pearl for a vintage finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-EA008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Vintage",
+    "images": [
+      "/assets/products/catalogue-EA008.webp"
+    ],
+    "imageAlt": "Butterfly Pearl Drops — unique product photograph"
+  },
+  {
+    "id": "EA009",
+    "name": "Twisted Mini Hoops",
+    "category": "Earrings",
+    "price": 699,
+    "description": "Twisted Mini Hoops pairs lavender tones with satin for a sculpted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Sculpted",
+    "images": [
+      "/assets/products/catalogue-EA009.webp"
+    ],
+    "imageAlt": "Twisted Mini Hoops — unique product photograph"
+  },
+  {
+    "id": "EA010",
+    "name": "Floral Ear Climbers",
+    "category": "Earrings",
+    "price": 799,
+    "description": "Floral Ear Climbers pairs rose gold tones with acrylic for a enamel finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Enamel",
+    "images": [
+      "/assets/products/catalogue-EA010.webp"
+    ],
+    "imageAlt": "Floral Ear Climbers — unique product photograph"
+  },
+  {
+    "id": "EA011",
+    "name": "Sunburst Stud Earrings",
+    "category": "Earrings",
+    "price": 299,
+    "description": "Sunburst Stud Earrings pairs gold tones with gold-plated alloy for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-EA011.webp"
+    ],
+    "imageAlt": "Sunburst Stud Earrings — unique product photograph"
+  },
+  {
+    "id": "EA012",
+    "name": "Blush Enamel Hoops",
+    "category": "Earrings",
+    "price": 349,
+    "description": "Blush Enamel Hoops pairs blush pink tones with stainless steel for a geometric finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Geometric",
+    "images": [
+      "/assets/products/catalogue-EA012.webp"
+    ],
+    "imageAlt": "Blush Enamel Hoops — unique product photograph"
+  },
+  {
+    "id": "EA013",
+    "name": "Celestial Drop Earrings",
+    "category": "Earrings",
+    "price": 399,
+    "description": "Celestial Drop Earrings pairs pearl white tones with faux pearl for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-EA013.webp"
+    ],
+    "imageAlt": "Celestial Drop Earrings — unique product photograph"
+  },
+  {
+    "id": "EA014",
+    "name": "Petite Clover Studs",
+    "category": "Earrings",
+    "price": 449,
+    "description": "Petite Clover Studs pairs lavender tones with satin for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-EA014.webp"
+    ],
+    "imageAlt": "Petite Clover Studs — unique product photograph"
+  },
+  {
+    "id": "EA015",
+    "name": "Champagne Crystal Hoops",
+    "category": "Earrings",
+    "price": 499,
+    "description": "Champagne Crystal Hoops pairs rose gold tones with acrylic for a bow finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-EA015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Bow",
+    "images": [
+      "/assets/products/catalogue-EA015.webp"
+    ],
+    "imageAlt": "Champagne Crystal Hoops — unique product photograph"
+  },
+  {
+    "id": "EA016",
+    "name": "Ribbon Pearl Earrings",
+    "category": "Earrings",
+    "price": 549,
+    "description": "Ribbon Pearl Earrings pairs gold tones with gold-plated alloy for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-EA016.webp"
+    ],
+    "imageAlt": "Ribbon Pearl Earrings — unique product photograph"
+  },
+  {
+    "id": "EA017",
+    "name": "Golden Leaf Drops",
+    "category": "Earrings",
+    "price": 599,
+    "description": "Golden Leaf Drops pairs blush pink tones with stainless steel for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-EA017.webp"
+    ],
+    "imageAlt": "Golden Leaf Drops — unique product photograph"
+  },
+  {
+    "id": "EA018",
+    "name": "Luna Crescent Studs",
+    "category": "Earrings",
+    "price": 649,
+    "description": "Luna Crescent Studs pairs pearl white tones with faux pearl for a vintage finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Vintage",
+    "images": [
+      "/assets/products/catalogue-EA018.webp"
+    ],
+    "imageAlt": "Luna Crescent Studs — unique product photograph"
+  },
+  {
+    "id": "EA019",
+    "name": "Vintage Pearl Chandeliers",
+    "category": "Earrings",
+    "price": 699,
+    "description": "Vintage Pearl Chandeliers pairs lavender tones with satin for a sculpted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Sculpted",
+    "images": [
+      "/assets/products/catalogue-EA019.webp"
+    ],
+    "imageAlt": "Vintage Pearl Chandeliers — unique product photograph"
+  },
+  {
+    "id": "EA020",
+    "name": "Dainty Star Huggies",
+    "category": "Earrings",
+    "price": 799,
+    "description": "Dainty Star Huggies pairs rose gold tones with acrylic for a enamel finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Enamel",
+    "images": [
+      "/assets/products/catalogue-EA020.webp"
+    ],
+    "imageAlt": "Dainty Star Huggies — unique product photograph"
+  },
+  {
+    "id": "EA021",
+    "name": "Garden Bloom Earrings",
+    "category": "Earrings",
+    "price": 299,
+    "description": "Garden Bloom Earrings pairs gold tones with gold-plated alloy for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-EA021.webp"
+    ],
+    "imageAlt": "Garden Bloom Earrings — unique product photograph"
+  },
+  {
+    "id": "EA022",
+    "name": "Sculpted Wave Hoops",
+    "category": "Earrings",
+    "price": 349,
+    "description": "Sculpted Wave Hoops pairs blush pink tones with stainless steel for a geometric finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-EA022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Geometric",
+    "images": [
+      "/assets/products/catalogue-EA022.webp"
+    ],
+    "imageAlt": "Sculpted Wave Hoops — unique product photograph"
+  },
+  {
+    "id": "EA023",
+    "name": "Heartline Drop Earrings",
+    "category": "Earrings",
+    "price": 399,
+    "description": "Heartline Drop Earrings pairs pearl white tones with faux pearl for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-EA023.webp"
+    ],
+    "imageAlt": "Heartline Drop Earrings — unique product photograph"
+  },
+  {
+    "id": "EA024",
+    "name": "Iris Glass Studs",
+    "category": "Earrings",
+    "price": 449,
+    "description": "Iris Glass Studs pairs lavender tones with satin for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-EA024.webp"
+    ],
+    "imageAlt": "Iris Glass Studs — unique product photograph"
+  },
+  {
+    "id": "EA025",
+    "name": "Everyday Halo Hoops",
+    "category": "Earrings",
+    "price": 499,
+    "description": "Everyday Halo Hoops pairs rose gold tones with acrylic for a bow finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-EA025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Bow",
+    "images": [
+      "/assets/products/catalogue-EA025.webp"
+    ],
+    "imageAlt": "Everyday Halo Hoops — unique product photograph"
+  },
+  {
+    "id": "RI001",
+    "name": "Petal Signet Ring",
+    "category": "Rings",
+    "price": 349,
+    "description": "Petal Signet Ring pairs gold tones with gold-plated alloy for a stacked finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-RI001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Stacked",
+    "images": [
+      "/assets/products/catalogue-RI001.webp"
+    ],
+    "imageAlt": "Petal Signet Ring — unique product photograph"
+  },
+  {
+    "id": "RI002",
+    "name": "Twisted Gold Band",
+    "category": "Rings",
+    "price": 399,
+    "description": "Twisted Gold Band pairs blush pink tones with stainless steel for a twisted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Twisted",
+    "images": [
+      "/assets/products/catalogue-RI002.webp"
+    ],
+    "imageAlt": "Twisted Gold Band — unique product photograph"
+  },
+  {
+    "id": "RI003",
+    "name": "Rose Quartz Ring",
+    "category": "Rings",
+    "price": 449,
+    "description": "Rose Quartz Ring pairs pearl white tones with faux pearl for a gemstone finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Gemstone",
+    "images": [
+      "/assets/products/catalogue-RI003.webp"
+    ],
+    "imageAlt": "Rose Quartz Ring — unique product photograph"
+  },
+  {
+    "id": "RI004",
+    "name": "Pearl Bezel Ring",
+    "category": "Rings",
+    "price": 499,
+    "description": "Pearl Bezel Ring pairs lavender tones with satin for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-RI004.webp"
+    ],
+    "imageAlt": "Pearl Bezel Ring — unique product photograph"
+  },
+  {
+    "id": "RI005",
+    "name": "Solitaire Halo Ring",
+    "category": "Rings",
+    "price": 549,
+    "description": "Solitaire Halo Ring pairs rose gold tones with acrylic for a solitaire finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Solitaire",
+    "images": [
+      "/assets/products/catalogue-RI005.webp"
+    ],
+    "imageAlt": "Solitaire Halo Ring — unique product photograph"
+  },
+  {
+    "id": "RI006",
+    "name": "Open Circle Ring",
+    "category": "Rings",
+    "price": 599,
+    "description": "Open Circle Ring pairs gold tones with gold-plated alloy for a openwork finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Openwork",
+    "images": [
+      "/assets/products/catalogue-RI006.webp"
+    ],
+    "imageAlt": "Open Circle Ring — unique product photograph"
+  },
+  {
+    "id": "RI007",
+    "name": "Daisy Stack Ring",
+    "category": "Rings",
+    "price": 649,
+    "description": "Daisy Stack Ring pairs blush pink tones with stainless steel for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-RI007.webp"
+    ],
+    "imageAlt": "Daisy Stack Ring — unique product photograph"
+  },
+  {
+    "id": "RI008",
+    "name": "Celestial Stone Ring",
+    "category": "Rings",
+    "price": 699,
+    "description": "Celestial Stone Ring pairs pearl white tones with faux pearl for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-RI008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-RI008.webp"
+    ],
+    "imageAlt": "Celestial Stone Ring — unique product photograph"
+  },
+  {
+    "id": "RI009",
+    "name": "Double Wave Ring",
+    "category": "Rings",
+    "price": 799,
+    "description": "Double Wave Ring pairs lavender tones with satin for a textured finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Textured",
+    "images": [
+      "/assets/products/catalogue-RI009.webp"
+    ],
+    "imageAlt": "Double Wave Ring — unique product photograph"
+  },
+  {
+    "id": "RI010",
+    "name": "Blush Enamel Band",
+    "category": "Rings",
+    "price": 299,
+    "description": "Blush Enamel Band pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-RI010.webp"
+    ],
+    "imageAlt": "Blush Enamel Band — unique product photograph"
+  },
+  {
+    "id": "RI011",
+    "name": "Floral Promise Ring",
+    "category": "Rings",
+    "price": 349,
+    "description": "Floral Promise Ring pairs gold tones with gold-plated alloy for a stacked finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Stacked",
+    "images": [
+      "/assets/products/catalogue-RI011.webp"
+    ],
+    "imageAlt": "Floral Promise Ring — unique product photograph"
+  },
+  {
+    "id": "RI012",
+    "name": "Sculpted Dome Ring",
+    "category": "Rings",
+    "price": 399,
+    "description": "Sculpted Dome Ring pairs blush pink tones with stainless steel for a twisted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Twisted",
+    "images": [
+      "/assets/products/catalogue-RI012.webp"
+    ],
+    "imageAlt": "Sculpted Dome Ring — unique product photograph"
+  },
+  {
+    "id": "RI013",
+    "name": "Tiny Heart Ring",
+    "category": "Rings",
+    "price": 449,
+    "description": "Tiny Heart Ring pairs pearl white tones with faux pearl for a gemstone finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Gemstone",
+    "images": [
+      "/assets/products/catalogue-RI013.webp"
+    ],
+    "imageAlt": "Tiny Heart Ring — unique product photograph"
+  },
+  {
+    "id": "RI014",
+    "name": "Golden Knot Ring",
+    "category": "Rings",
+    "price": 499,
+    "description": "Golden Knot Ring pairs lavender tones with satin for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-RI014.webp"
+    ],
+    "imageAlt": "Golden Knot Ring — unique product photograph"
+  },
+  {
+    "id": "RI015",
+    "name": "Crystal Vine Ring",
+    "category": "Rings",
+    "price": 549,
+    "description": "Crystal Vine Ring pairs rose gold tones with acrylic for a solitaire finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-RI015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Solitaire",
+    "images": [
+      "/assets/products/catalogue-RI015.webp"
+    ],
+    "imageAlt": "Crystal Vine Ring — unique product photograph"
+  },
+  {
+    "id": "RI016",
+    "name": "Moonstone Orbit Ring",
+    "category": "Rings",
+    "price": 599,
+    "description": "Moonstone Orbit Ring pairs gold tones with gold-plated alloy for a openwork finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Openwork",
+    "images": [
+      "/assets/products/catalogue-RI016.webp"
+    ],
+    "imageAlt": "Moonstone Orbit Ring — unique product photograph"
+  },
+  {
+    "id": "RI017",
+    "name": "Vintage Pearl Ring",
+    "category": "Rings",
+    "price": 649,
+    "description": "Vintage Pearl Ring pairs blush pink tones with stainless steel for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-RI017.webp"
+    ],
+    "imageAlt": "Vintage Pearl Ring — unique product photograph"
+  },
+  {
+    "id": "RI018",
+    "name": "Luna Signet Ring",
+    "category": "Rings",
+    "price": 699,
+    "description": "Luna Signet Ring pairs pearl white tones with faux pearl for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-RI018.webp"
+    ],
+    "imageAlt": "Luna Signet Ring — unique product photograph"
+  },
+  {
+    "id": "RI019",
+    "name": "Dainty Clover Ring",
+    "category": "Rings",
+    "price": 799,
+    "description": "Dainty Clover Ring pairs lavender tones with satin for a textured finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Textured",
+    "images": [
+      "/assets/products/catalogue-RI019.webp"
+    ],
+    "imageAlt": "Dainty Clover Ring — unique product photograph"
+  },
+  {
+    "id": "RI020",
+    "name": "Sunbeam Stack Ring",
+    "category": "Rings",
+    "price": 299,
+    "description": "Sunbeam Stack Ring pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-RI020.webp"
+    ],
+    "imageAlt": "Sunbeam Stack Ring — unique product photograph"
+  },
+  {
+    "id": "RI021",
+    "name": "Rope Twist Ring",
+    "category": "Rings",
+    "price": 349,
+    "description": "Rope Twist Ring pairs gold tones with gold-plated alloy for a stacked finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Stacked",
+    "images": [
+      "/assets/products/catalogue-RI021.webp"
+    ],
+    "imageAlt": "Rope Twist Ring — unique product photograph"
+  },
+  {
+    "id": "RI022",
+    "name": "Bloom Cluster Ring",
+    "category": "Rings",
+    "price": 399,
+    "description": "Bloom Cluster Ring pairs blush pink tones with stainless steel for a twisted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-RI022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Twisted",
+    "images": [
+      "/assets/products/catalogue-RI022.webp"
+    ],
+    "imageAlt": "Bloom Cluster Ring — unique product photograph"
+  },
+  {
+    "id": "RI023",
+    "name": "Everyday Slim Band",
+    "category": "Rings",
+    "price": 449,
+    "description": "Everyday Slim Band pairs pearl white tones with faux pearl for a gemstone finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Gemstone",
+    "images": [
+      "/assets/products/catalogue-RI023.webp"
+    ],
+    "imageAlt": "Everyday Slim Band — unique product photograph"
+  },
+  {
+    "id": "RI024",
+    "name": "Starburst Cocktail Ring",
+    "category": "Rings",
+    "price": 499,
+    "description": "Starburst Cocktail Ring pairs lavender tones with satin for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-RI024.webp"
+    ],
+    "imageAlt": "Starburst Cocktail Ring — unique product photograph"
+  },
+  {
+    "id": "RI025",
+    "name": "Petite Gemstone Ring",
+    "category": "Rings",
+    "price": 549,
+    "description": "Petite Gemstone Ring pairs rose gold tones with acrylic for a solitaire finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-RI025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Solitaire",
+    "images": [
+      "/assets/products/catalogue-RI025.webp"
+    ],
+    "imageAlt": "Petite Gemstone Ring — unique product photograph"
+  },
+  {
+    "id": "NE001",
+    "name": "Layered Pearl Necklace",
+    "category": "Necklaces",
+    "price": 399,
+    "description": "Layered Pearl Necklace pairs gold tones with gold-plated alloy for a layered finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-NE001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Layered",
+    "images": [
+      "/assets/products/catalogue-NE001.webp"
+    ],
+    "imageAlt": "Layered Pearl Necklace — unique product photograph"
+  },
+  {
+    "id": "NE002",
+    "name": "Tiny Initial Pendant",
+    "category": "Necklaces",
+    "price": 449,
+    "description": "Tiny Initial Pendant pairs blush pink tones with stainless steel for a pendant finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pendant",
+    "images": [
+      "/assets/products/catalogue-NE002.webp"
+    ],
+    "imageAlt": "Tiny Initial Pendant — unique product photograph"
+  },
+  {
+    "id": "NE003",
+    "name": "Pearl Teardrop Necklace",
+    "category": "Necklaces",
+    "price": 499,
+    "description": "Pearl Teardrop Necklace pairs pearl white tones with faux pearl for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-NE003.webp"
+    ],
+    "imageAlt": "Pearl Teardrop Necklace — unique product photograph"
+  },
+  {
+    "id": "NE004",
+    "name": "Sunshine Chain Necklace",
+    "category": "Necklaces",
+    "price": 549,
+    "description": "Sunshine Chain Necklace pairs lavender tones with satin for a chain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Chain",
+    "images": [
+      "/assets/products/catalogue-NE004.webp"
+    ],
+    "imageAlt": "Sunshine Chain Necklace — unique product photograph"
+  },
+  {
+    "id": "NE005",
+    "name": "Daisy Charm Necklace",
+    "category": "Necklaces",
+    "price": 599,
+    "description": "Daisy Charm Necklace pairs rose gold tones with acrylic for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-NE005.webp"
+    ],
+    "imageAlt": "Daisy Charm Necklace — unique product photograph"
+  },
+  {
+    "id": "NE006",
+    "name": "Moonbeam Pendant",
+    "category": "Necklaces",
+    "price": 649,
+    "description": "Moonbeam Pendant pairs gold tones with gold-plated alloy for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-NE006.webp"
+    ],
+    "imageAlt": "Moonbeam Pendant — unique product photograph"
+  },
+  {
+    "id": "NE007",
+    "name": "Heart Locket Necklace",
+    "category": "Necklaces",
+    "price": 699,
+    "description": "Heart Locket Necklace pairs blush pink tones with stainless steel for a locket finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Locket",
+    "images": [
+      "/assets/products/catalogue-NE007.webp"
+    ],
+    "imageAlt": "Heart Locket Necklace — unique product photograph"
+  },
+  {
+    "id": "NE008",
+    "name": "Golden Hour Chain",
+    "category": "Necklaces",
+    "price": 799,
+    "description": "Golden Hour Chain pairs pearl white tones with faux pearl for a charm finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-NE008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Charm",
+    "images": [
+      "/assets/products/catalogue-NE008.webp"
+    ],
+    "imageAlt": "Golden Hour Chain — unique product photograph"
+  },
+  {
+    "id": "NE009",
+    "name": "Bloom Drop Necklace",
+    "category": "Necklaces",
+    "price": 299,
+    "description": "Bloom Drop Necklace pairs lavender tones with satin for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-NE009.webp"
+    ],
+    "imageAlt": "Bloom Drop Necklace — unique product photograph"
+  },
+  {
+    "id": "NE010",
+    "name": "Starry Night Pendant",
+    "category": "Necklaces",
+    "price": 349,
+    "description": "Starry Night Pendant pairs rose gold tones with acrylic for a vintage finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Vintage",
+    "images": [
+      "/assets/products/catalogue-NE010.webp"
+    ],
+    "imageAlt": "Starry Night Pendant — unique product photograph"
+  },
+  {
+    "id": "NE011",
+    "name": "Butterfly Link Necklace",
+    "category": "Necklaces",
+    "price": 399,
+    "description": "Butterfly Link Necklace pairs gold tones with gold-plated alloy for a layered finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Layered",
+    "images": [
+      "/assets/products/catalogue-NE011.webp"
+    ],
+    "imageAlt": "Butterfly Link Necklace — unique product photograph"
+  },
+  {
+    "id": "NE012",
+    "name": "Celestial Layer Necklace",
+    "category": "Necklaces",
+    "price": 449,
+    "description": "Celestial Layer Necklace pairs blush pink tones with stainless steel for a pendant finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pendant",
+    "images": [
+      "/assets/products/catalogue-NE012.webp"
+    ],
+    "imageAlt": "Celestial Layer Necklace — unique product photograph"
+  },
+  {
+    "id": "NE013",
+    "name": "Rose Quartz Pendant",
+    "category": "Necklaces",
+    "price": 499,
+    "description": "Rose Quartz Pendant pairs pearl white tones with faux pearl for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-NE013.webp"
+    ],
+    "imageAlt": "Rose Quartz Pendant — unique product photograph"
+  },
+  {
+    "id": "NE014",
+    "name": "Dainty Clover Necklace",
+    "category": "Necklaces",
+    "price": 549,
+    "description": "Dainty Clover Necklace pairs lavender tones with satin for a chain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Chain",
+    "images": [
+      "/assets/products/catalogue-NE014.webp"
+    ],
+    "imageAlt": "Dainty Clover Necklace — unique product photograph"
+  },
+  {
+    "id": "NE015",
+    "name": "Ribbon Bow Necklace",
+    "category": "Necklaces",
+    "price": 599,
+    "description": "Ribbon Bow Necklace pairs rose gold tones with acrylic for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-NE015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-NE015.webp"
+    ],
+    "imageAlt": "Ribbon Bow Necklace — unique product photograph"
+  },
+  {
+    "id": "NE016",
+    "name": "Golden Leaf Pendant",
+    "category": "Necklaces",
+    "price": 649,
+    "description": "Golden Leaf Pendant pairs gold tones with gold-plated alloy for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-NE016.webp"
+    ],
+    "imageAlt": "Golden Leaf Pendant — unique product photograph"
+  },
+  {
+    "id": "NE017",
+    "name": "Luna Crescent Necklace",
+    "category": "Necklaces",
+    "price": 699,
+    "description": "Luna Crescent Necklace pairs blush pink tones with stainless steel for a locket finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Locket",
+    "images": [
+      "/assets/products/catalogue-NE017.webp"
+    ],
+    "imageAlt": "Luna Crescent Necklace — unique product photograph"
+  },
+  {
+    "id": "NE018",
+    "name": "Vintage Pearl Strand",
+    "category": "Necklaces",
+    "price": 799,
+    "description": "Vintage Pearl Strand pairs pearl white tones with faux pearl for a charm finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Charm",
+    "images": [
+      "/assets/products/catalogue-NE018.webp"
+    ],
+    "imageAlt": "Vintage Pearl Strand — unique product photograph"
+  },
+  {
+    "id": "NE019",
+    "name": "Sculpted Wave Necklace",
+    "category": "Necklaces",
+    "price": 299,
+    "description": "Sculpted Wave Necklace pairs lavender tones with satin for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-NE019.webp"
+    ],
+    "imageAlt": "Sculpted Wave Necklace — unique product photograph"
+  },
+  {
+    "id": "NE020",
+    "name": "Petite Birthstone Chain",
+    "category": "Necklaces",
+    "price": 349,
+    "description": "Petite Birthstone Chain pairs rose gold tones with acrylic for a vintage finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Vintage",
+    "images": [
+      "/assets/products/catalogue-NE020.webp"
+    ],
+    "imageAlt": "Petite Birthstone Chain — unique product photograph"
+  },
+  {
+    "id": "NE021",
+    "name": "Garden Bloom Pendant",
+    "category": "Necklaces",
+    "price": 399,
+    "description": "Garden Bloom Pendant pairs gold tones with gold-plated alloy for a layered finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Layered",
+    "images": [
+      "/assets/products/catalogue-NE021.webp"
+    ],
+    "imageAlt": "Garden Bloom Pendant — unique product photograph"
+  },
+  {
+    "id": "NE022",
+    "name": "Twisted Rope Necklace",
+    "category": "Necklaces",
+    "price": 449,
+    "description": "Twisted Rope Necklace pairs blush pink tones with stainless steel for a pendant finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-NE022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pendant",
+    "images": [
+      "/assets/products/catalogue-NE022.webp"
+    ],
+    "imageAlt": "Twisted Rope Necklace — unique product photograph"
+  },
+  {
+    "id": "NE023",
+    "name": "Everyday Herringbone Chain",
+    "category": "Necklaces",
+    "price": 499,
+    "description": "Everyday Herringbone Chain pairs pearl white tones with faux pearl for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-NE023.webp"
+    ],
+    "imageAlt": "Everyday Herringbone Chain — unique product photograph"
+  },
+  {
+    "id": "NE024",
+    "name": "Crystal Halo Necklace",
+    "category": "Necklaces",
+    "price": 549,
+    "description": "Crystal Halo Necklace pairs lavender tones with satin for a chain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Chain",
+    "images": [
+      "/assets/products/catalogue-NE024.webp"
+    ],
+    "imageAlt": "Crystal Halo Necklace — unique product photograph"
+  },
+  {
+    "id": "NE025",
+    "name": "Little Love Locket",
+    "category": "Necklaces",
+    "price": 599,
+    "description": "Little Love Locket pairs rose gold tones with acrylic for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-NE025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-NE025.webp"
+    ],
+    "imageAlt": "Little Love Locket — unique product photograph"
+  },
+  {
+    "id": "BR001",
+    "name": "Golden Link Bracelet",
+    "category": "Bracelets",
+    "price": 449,
+    "description": "Golden Link Bracelet pairs gold tones with gold-plated alloy for a link finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BR001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Link",
+    "images": [
+      "/assets/products/catalogue-BR001.webp"
+    ],
+    "imageAlt": "Golden Link Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR002",
+    "name": "Pearl Strand Bracelet",
+    "category": "Bracelets",
+    "price": 499,
+    "description": "Pearl Strand Bracelet pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BR002.webp"
+    ],
+    "imageAlt": "Pearl Strand Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR003",
+    "name": "Dainty Clover Bracelet",
+    "category": "Bracelets",
+    "price": 549,
+    "description": "Dainty Clover Bracelet pairs pearl white tones with faux pearl for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-BR003.webp"
+    ],
+    "imageAlt": "Dainty Clover Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR004",
+    "name": "Blush Bead Bracelet",
+    "category": "Bracelets",
+    "price": 599,
+    "description": "Blush Bead Bracelet pairs lavender tones with satin for a charm finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Charm",
+    "images": [
+      "/assets/products/catalogue-BR004.webp"
+    ],
+    "imageAlt": "Blush Bead Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR005",
+    "name": "Twinkle Chain Bracelet",
+    "category": "Bracelets",
+    "price": 649,
+    "description": "Twinkle Chain Bracelet pairs rose gold tones with acrylic for a tennis finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Tennis",
+    "images": [
+      "/assets/products/catalogue-BR005.webp"
+    ],
+    "imageAlt": "Twinkle Chain Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR006",
+    "name": "Heart Toggle Bracelet",
+    "category": "Bracelets",
+    "price": 699,
+    "description": "Heart Toggle Bracelet pairs gold tones with gold-plated alloy for a cuff finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Cuff",
+    "images": [
+      "/assets/products/catalogue-BR006.webp"
+    ],
+    "imageAlt": "Heart Toggle Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR007",
+    "name": "Everyday Shine Bracelet",
+    "category": "Bracelets",
+    "price": 799,
+    "description": "Everyday Shine Bracelet pairs blush pink tones with stainless steel for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-BR007.webp"
+    ],
+    "imageAlt": "Everyday Shine Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR008",
+    "name": "Floral Charm Bracelet",
+    "category": "Bracelets",
+    "price": 299,
+    "description": "Floral Charm Bracelet pairs pearl white tones with faux pearl for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BR008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-BR008.webp"
+    ],
+    "imageAlt": "Floral Charm Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR009",
+    "name": "Luna Cuff Bracelet",
+    "category": "Bracelets",
+    "price": 349,
+    "description": "Luna Cuff Bracelet pairs lavender tones with satin for a twisted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Twisted",
+    "images": [
+      "/assets/products/catalogue-BR009.webp"
+    ],
+    "imageAlt": "Luna Cuff Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR010",
+    "name": "Soft Sparkle Bracelet",
+    "category": "Bracelets",
+    "price": 399,
+    "description": "Soft Sparkle Bracelet pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-BR010.webp"
+    ],
+    "imageAlt": "Soft Sparkle Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR011",
+    "name": "Butterfly Tennis Bracelet",
+    "category": "Bracelets",
+    "price": 449,
+    "description": "Butterfly Tennis Bracelet pairs gold tones with gold-plated alloy for a link finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Link",
+    "images": [
+      "/assets/products/catalogue-BR011.webp"
+    ],
+    "imageAlt": "Butterfly Tennis Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR012",
+    "name": "Rose Quartz Beaded Bracelet",
+    "category": "Bracelets",
+    "price": 499,
+    "description": "Rose Quartz Beaded Bracelet pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BR012.webp"
+    ],
+    "imageAlt": "Rose Quartz Beaded Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR013",
+    "name": "Golden Knot Bracelet",
+    "category": "Bracelets",
+    "price": 549,
+    "description": "Golden Knot Bracelet pairs pearl white tones with faux pearl for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-BR013.webp"
+    ],
+    "imageAlt": "Golden Knot Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR014",
+    "name": "Daisy Chain Bracelet",
+    "category": "Bracelets",
+    "price": 599,
+    "description": "Daisy Chain Bracelet pairs lavender tones with satin for a charm finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Charm",
+    "images": [
+      "/assets/products/catalogue-BR014.webp"
+    ],
+    "imageAlt": "Daisy Chain Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR015",
+    "name": "Celestial Charm Bracelet",
+    "category": "Bracelets",
+    "price": 649,
+    "description": "Celestial Charm Bracelet pairs rose gold tones with acrylic for a tennis finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BR015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Tennis",
+    "images": [
+      "/assets/products/catalogue-BR015.webp"
+    ],
+    "imageAlt": "Celestial Charm Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR016",
+    "name": "Pearl Bow Bracelet",
+    "category": "Bracelets",
+    "price": 699,
+    "description": "Pearl Bow Bracelet pairs gold tones with gold-plated alloy for a cuff finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Cuff",
+    "images": [
+      "/assets/products/catalogue-BR016.webp"
+    ],
+    "imageAlt": "Pearl Bow Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR017",
+    "name": "Sculpted Wave Cuff",
+    "category": "Bracelets",
+    "price": 799,
+    "description": "Sculpted Wave Cuff pairs blush pink tones with stainless steel for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-BR017.webp"
+    ],
+    "imageAlt": "Sculpted Wave Cuff — unique product photograph"
+  },
+  {
+    "id": "BR018",
+    "name": "Tiny Star Bracelet",
+    "category": "Bracelets",
+    "price": 299,
+    "description": "Tiny Star Bracelet pairs pearl white tones with faux pearl for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-BR018.webp"
+    ],
+    "imageAlt": "Tiny Star Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR019",
+    "name": "Vintage Link Bracelet",
+    "category": "Bracelets",
+    "price": 349,
+    "description": "Vintage Link Bracelet pairs lavender tones with satin for a twisted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Twisted",
+    "images": [
+      "/assets/products/catalogue-BR019.webp"
+    ],
+    "imageAlt": "Vintage Link Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR020",
+    "name": "Sunbeam Chain Bracelet",
+    "category": "Bracelets",
+    "price": 399,
+    "description": "Sunbeam Chain Bracelet pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-BR020.webp"
+    ],
+    "imageAlt": "Sunbeam Chain Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR021",
+    "name": "Petite Gem Bracelet",
+    "category": "Bracelets",
+    "price": 449,
+    "description": "Petite Gem Bracelet pairs gold tones with gold-plated alloy for a link finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Link",
+    "images": [
+      "/assets/products/catalogue-BR021.webp"
+    ],
+    "imageAlt": "Petite Gem Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR022",
+    "name": "Garden Party Bracelet",
+    "category": "Bracelets",
+    "price": 499,
+    "description": "Garden Party Bracelet pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BR022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BR022.webp"
+    ],
+    "imageAlt": "Garden Party Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR023",
+    "name": "Twisted Rope Bracelet",
+    "category": "Bracelets",
+    "price": 549,
+    "description": "Twisted Rope Bracelet pairs pearl white tones with faux pearl for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-BR023.webp"
+    ],
+    "imageAlt": "Twisted Rope Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR024",
+    "name": "Crystal Tennis Bracelet",
+    "category": "Bracelets",
+    "price": 599,
+    "description": "Crystal Tennis Bracelet pairs lavender tones with satin for a charm finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Charm",
+    "images": [
+      "/assets/products/catalogue-BR024.webp"
+    ],
+    "imageAlt": "Crystal Tennis Bracelet — unique product photograph"
+  },
+  {
+    "id": "BR025",
+    "name": "Little Love Bracelet",
+    "category": "Bracelets",
+    "price": 649,
+    "description": "Little Love Bracelet pairs rose gold tones with acrylic for a tennis finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Tennis",
+    "images": [
+      "/assets/products/catalogue-BR025.webp"
+    ],
+    "imageAlt": "Little Love Bracelet — unique product photograph"
+  },
+  {
+    "id": "BA001",
+    "name": "Classic Gold Bangle",
+    "category": "Bangles",
+    "price": 499,
+    "description": "Classic Gold Bangle pairs gold tones with gold-plated alloy for a classic finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BA001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Classic",
+    "images": [
+      "/assets/products/catalogue-BA001.webp"
+    ],
+    "imageAlt": "Classic Gold Bangle — unique product photograph"
+  },
+  {
+    "id": "BA002",
+    "name": "Open Bloom Bangle",
+    "category": "Bangles",
+    "price": 549,
+    "description": "Open Bloom Bangle pairs blush pink tones with stainless steel for a openwork finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Openwork",
+    "images": [
+      "/assets/products/catalogue-BA002.webp"
+    ],
+    "imageAlt": "Open Bloom Bangle — unique product photograph"
+  },
+  {
+    "id": "BA003",
+    "name": "Twisted Shine Bangle",
+    "category": "Bangles",
+    "price": 599,
+    "description": "Twisted Shine Bangle pairs pearl white tones with faux pearl for a twisted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Twisted",
+    "images": [
+      "/assets/products/catalogue-BA003.webp"
+    ],
+    "imageAlt": "Twisted Shine Bangle — unique product photograph"
+  },
+  {
+    "id": "BA004",
+    "name": "Pearl Edge Bangle",
+    "category": "Bangles",
+    "price": 649,
+    "description": "Pearl Edge Bangle pairs lavender tones with satin for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BA004.webp"
+    ],
+    "imageAlt": "Pearl Edge Bangle — unique product photograph"
+  },
+  {
+    "id": "BA005",
+    "name": "Petal Stack Bangle",
+    "category": "Bangles",
+    "price": 699,
+    "description": "Petal Stack Bangle pairs rose gold tones with acrylic for a stacked finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Stacked",
+    "images": [
+      "/assets/products/catalogue-BA005.webp"
+    ],
+    "imageAlt": "Petal Stack Bangle — unique product photograph"
+  },
+  {
+    "id": "BA006",
+    "name": "Sculpted Curve Bangle",
+    "category": "Bangles",
+    "price": 799,
+    "description": "Sculpted Curve Bangle pairs gold tones with gold-plated alloy for a sculpted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Sculpted",
+    "images": [
+      "/assets/products/catalogue-BA006.webp"
+    ],
+    "imageAlt": "Sculpted Curve Bangle — unique product photograph"
+  },
+  {
+    "id": "BA007",
+    "name": "Minimal Glow Bangle",
+    "category": "Bangles",
+    "price": 299,
+    "description": "Minimal Glow Bangle pairs blush pink tones with stainless steel for a enamel finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Enamel",
+    "images": [
+      "/assets/products/catalogue-BA007.webp"
+    ],
+    "imageAlt": "Minimal Glow Bangle — unique product photograph"
+  },
+  {
+    "id": "BA008",
+    "name": "Golden Wave Bangle",
+    "category": "Bangles",
+    "price": 349,
+    "description": "Golden Wave Bangle pairs pearl white tones with faux pearl for a textured finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BA008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Textured",
+    "images": [
+      "/assets/products/catalogue-BA008.webp"
+    ],
+    "imageAlt": "Golden Wave Bangle — unique product photograph"
+  },
+  {
+    "id": "BA009",
+    "name": "Daisy Line Bangle",
+    "category": "Bangles",
+    "price": 399,
+    "description": "Daisy Line Bangle pairs lavender tones with satin for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-BA009.webp"
+    ],
+    "imageAlt": "Daisy Line Bangle — unique product photograph"
+  },
+  {
+    "id": "BA010",
+    "name": "Blush Enamel Bangle",
+    "category": "Bangles",
+    "price": 449,
+    "description": "Blush Enamel Bangle pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-BA010.webp"
+    ],
+    "imageAlt": "Blush Enamel Bangle — unique product photograph"
+  },
+  {
+    "id": "BA011",
+    "name": "Crystal Rim Bangle",
+    "category": "Bangles",
+    "price": 499,
+    "description": "Crystal Rim Bangle pairs gold tones with gold-plated alloy for a classic finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Classic",
+    "images": [
+      "/assets/products/catalogue-BA011.webp"
+    ],
+    "imageAlt": "Crystal Rim Bangle — unique product photograph"
+  },
+  {
+    "id": "BA012",
+    "name": "Floral Engraved Bangle",
+    "category": "Bangles",
+    "price": 549,
+    "description": "Floral Engraved Bangle pairs blush pink tones with stainless steel for a openwork finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Openwork",
+    "images": [
+      "/assets/products/catalogue-BA012.webp"
+    ],
+    "imageAlt": "Floral Engraved Bangle — unique product photograph"
+  },
+  {
+    "id": "BA013",
+    "name": "Celestial Cuff Bangle",
+    "category": "Bangles",
+    "price": 599,
+    "description": "Celestial Cuff Bangle pairs pearl white tones with faux pearl for a twisted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Twisted",
+    "images": [
+      "/assets/products/catalogue-BA013.webp"
+    ],
+    "imageAlt": "Celestial Cuff Bangle — unique product photograph"
+  },
+  {
+    "id": "BA014",
+    "name": "Hammered Gold Bangle",
+    "category": "Bangles",
+    "price": 649,
+    "description": "Hammered Gold Bangle pairs lavender tones with satin for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BA014.webp"
+    ],
+    "imageAlt": "Hammered Gold Bangle — unique product photograph"
+  },
+  {
+    "id": "BA015",
+    "name": "Double Row Bangle",
+    "category": "Bangles",
+    "price": 699,
+    "description": "Double Row Bangle pairs rose gold tones with acrylic for a stacked finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BA015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Stacked",
+    "images": [
+      "/assets/products/catalogue-BA015.webp"
+    ],
+    "imageAlt": "Double Row Bangle — unique product photograph"
+  },
+  {
+    "id": "BA016",
+    "name": "Petite Pearl Bangle",
+    "category": "Bangles",
+    "price": 799,
+    "description": "Petite Pearl Bangle pairs gold tones with gold-plated alloy for a sculpted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Sculpted",
+    "images": [
+      "/assets/products/catalogue-BA016.webp"
+    ],
+    "imageAlt": "Petite Pearl Bangle — unique product photograph"
+  },
+  {
+    "id": "BA017",
+    "name": "Rose Quartz Bangle",
+    "category": "Bangles",
+    "price": 299,
+    "description": "Rose Quartz Bangle pairs blush pink tones with stainless steel for a enamel finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Enamel",
+    "images": [
+      "/assets/products/catalogue-BA017.webp"
+    ],
+    "imageAlt": "Rose Quartz Bangle — unique product photograph"
+  },
+  {
+    "id": "BA018",
+    "name": "Vintage Filigree Bangle",
+    "category": "Bangles",
+    "price": 349,
+    "description": "Vintage Filigree Bangle pairs pearl white tones with faux pearl for a textured finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Textured",
+    "images": [
+      "/assets/products/catalogue-BA018.webp"
+    ],
+    "imageAlt": "Vintage Filigree Bangle — unique product photograph"
+  },
+  {
+    "id": "BA019",
+    "name": "Sunburst Bangle",
+    "category": "Bangles",
+    "price": 399,
+    "description": "Sunburst Bangle pairs lavender tones with satin for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-BA019.webp"
+    ],
+    "imageAlt": "Sunburst Bangle — unique product photograph"
+  },
+  {
+    "id": "BA020",
+    "name": "Twist Knot Bangle",
+    "category": "Bangles",
+    "price": 449,
+    "description": "Twist Knot Bangle pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-BA020.webp"
+    ],
+    "imageAlt": "Twist Knot Bangle — unique product photograph"
+  },
+  {
+    "id": "BA021",
+    "name": "Everyday Slim Bangle",
+    "category": "Bangles",
+    "price": 499,
+    "description": "Everyday Slim Bangle pairs gold tones with gold-plated alloy for a classic finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Classic",
+    "images": [
+      "/assets/products/catalogue-BA021.webp"
+    ],
+    "imageAlt": "Everyday Slim Bangle — unique product photograph"
+  },
+  {
+    "id": "BA022",
+    "name": "Garden Bloom Bangle",
+    "category": "Bangles",
+    "price": 549,
+    "description": "Garden Bloom Bangle pairs blush pink tones with stainless steel for a openwork finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BA022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Openwork",
+    "images": [
+      "/assets/products/catalogue-BA022.webp"
+    ],
+    "imageAlt": "Garden Bloom Bangle — unique product photograph"
+  },
+  {
+    "id": "BA023",
+    "name": "Open Heart Bangle",
+    "category": "Bangles",
+    "price": 599,
+    "description": "Open Heart Bangle pairs pearl white tones with faux pearl for a twisted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Twisted",
+    "images": [
+      "/assets/products/catalogue-BA023.webp"
+    ],
+    "imageAlt": "Open Heart Bangle — unique product photograph"
+  },
+  {
+    "id": "BA024",
+    "name": "Soft Matte Bangle",
+    "category": "Bangles",
+    "price": 649,
+    "description": "Soft Matte Bangle pairs lavender tones with satin for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BA024.webp"
+    ],
+    "imageAlt": "Soft Matte Bangle — unique product photograph"
+  },
+  {
+    "id": "BA025",
+    "name": "Statement Halo Bangle",
+    "category": "Bangles",
+    "price": 699,
+    "description": "Statement Halo Bangle pairs rose gold tones with acrylic for a stacked finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BA025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Stacked",
+    "images": [
+      "/assets/products/catalogue-BA025.webp"
+    ],
+    "imageAlt": "Statement Halo Bangle — unique product photograph"
+  },
+  {
+    "id": "HA001",
+    "name": "Satin Scrunchie",
+    "category": "Hair Accessories",
+    "price": 549,
+    "description": "Satin Scrunchie pairs gold tones with gold-plated alloy for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-HA001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-HA001.webp"
+    ],
+    "imageAlt": "Satin Scrunchie — unique product photograph"
+  },
+  {
+    "id": "HA002",
+    "name": "Pearl Claw Clip",
+    "category": "Hair Accessories",
+    "price": 599,
+    "description": "Pearl Claw Clip pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-HA002.webp"
+    ],
+    "imageAlt": "Pearl Claw Clip — unique product photograph"
+  },
+  {
+    "id": "HA003",
+    "name": "Marble Hair Clip",
+    "category": "Hair Accessories",
+    "price": 649,
+    "description": "Marble Hair Clip pairs pearl white tones with faux pearl for a marble finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Marble",
+    "images": [
+      "/assets/products/catalogue-HA003.webp"
+    ],
+    "imageAlt": "Marble Hair Clip — unique product photograph"
+  },
+  {
+    "id": "HA004",
+    "name": "Velvet Headband",
+    "category": "Hair Accessories",
+    "price": 699,
+    "description": "Velvet Headband pairs lavender tones with satin for a velvet finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Velvet",
+    "images": [
+      "/assets/products/catalogue-HA004.webp"
+    ],
+    "imageAlt": "Velvet Headband — unique product photograph"
+  },
+  {
+    "id": "HA005",
+    "name": "Everyday Claw Clip",
+    "category": "Hair Accessories",
+    "price": 799,
+    "description": "Everyday Claw Clip pairs rose gold tones with acrylic for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-HA005.webp"
+    ],
+    "imageAlt": "Everyday Claw Clip — unique product photograph"
+  },
+  {
+    "id": "HA006",
+    "name": "Floral Barrette",
+    "category": "Hair Accessories",
+    "price": 299,
+    "description": "Floral Barrette pairs gold tones with gold-plated alloy for a bow finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Bow",
+    "images": [
+      "/assets/products/catalogue-HA006.webp"
+    ],
+    "imageAlt": "Floral Barrette — unique product photograph"
+  },
+  {
+    "id": "HA007",
+    "name": "Mini Bow Hair Clip",
+    "category": "Hair Accessories",
+    "price": 349,
+    "description": "Mini Bow Hair Clip pairs blush pink tones with stainless steel for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-HA007.webp"
+    ],
+    "imageAlt": "Mini Bow Hair Clip — unique product photograph"
+  },
+  {
+    "id": "HA008",
+    "name": "Cloud Pearl Comb",
+    "category": "Hair Accessories",
+    "price": 399,
+    "description": "Cloud Pearl Comb pairs pearl white tones with faux pearl for a tortoiseshell finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-HA008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Tortoiseshell",
+    "images": [
+      "/assets/products/catalogue-HA008.webp"
+    ],
+    "imageAlt": "Cloud Pearl Comb — unique product photograph"
+  },
+  {
+    "id": "HA009",
+    "name": "Golden Hair Pin",
+    "category": "Hair Accessories",
+    "price": 449,
+    "description": "Golden Hair Pin pairs lavender tones with satin for a metallic finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Metallic",
+    "images": [
+      "/assets/products/catalogue-HA009.webp"
+    ],
+    "imageAlt": "Golden Hair Pin — unique product photograph"
+  },
+  {
+    "id": "HA010",
+    "name": "Soft Knot Headband",
+    "category": "Hair Accessories",
+    "price": 499,
+    "description": "Soft Knot Headband pairs rose gold tones with acrylic for a classic finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Classic",
+    "images": [
+      "/assets/products/catalogue-HA010.webp"
+    ],
+    "imageAlt": "Soft Knot Headband — unique product photograph"
+  },
+  {
+    "id": "HA011",
+    "name": "Tortoiseshell Clip",
+    "category": "Hair Accessories",
+    "price": 549,
+    "description": "Tortoiseshell Clip pairs gold tones with gold-plated alloy for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-HA011.webp"
+    ],
+    "imageAlt": "Tortoiseshell Clip — unique product photograph"
+  },
+  {
+    "id": "HA012",
+    "name": "Crystal Leaf Barrette",
+    "category": "Hair Accessories",
+    "price": 599,
+    "description": "Crystal Leaf Barrette pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-HA012.webp"
+    ],
+    "imageAlt": "Crystal Leaf Barrette — unique product photograph"
+  },
+  {
+    "id": "HA013",
+    "name": "Blush Satin Scrunchie",
+    "category": "Hair Accessories",
+    "price": 649,
+    "description": "Blush Satin Scrunchie pairs pearl white tones with faux pearl for a marble finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Marble",
+    "images": [
+      "/assets/products/catalogue-HA013.webp"
+    ],
+    "imageAlt": "Blush Satin Scrunchie — unique product photograph"
+  },
+  {
+    "id": "HA014",
+    "name": "Daisy Hair Comb",
+    "category": "Hair Accessories",
+    "price": 699,
+    "description": "Daisy Hair Comb pairs lavender tones with satin for a velvet finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Velvet",
+    "images": [
+      "/assets/products/catalogue-HA014.webp"
+    ],
+    "imageAlt": "Daisy Hair Comb — unique product photograph"
+  },
+  {
+    "id": "HA015",
+    "name": "Ribbon Twist Clip",
+    "category": "Hair Accessories",
+    "price": 799,
+    "description": "Ribbon Twist Clip pairs rose gold tones with acrylic for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-HA015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-HA015.webp"
+    ],
+    "imageAlt": "Ribbon Twist Clip — unique product photograph"
+  },
+  {
+    "id": "HA016",
+    "name": "Pearl Padded Headband",
+    "category": "Hair Accessories",
+    "price": 299,
+    "description": "Pearl Padded Headband pairs gold tones with gold-plated alloy for a bow finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Bow",
+    "images": [
+      "/assets/products/catalogue-HA016.webp"
+    ],
+    "imageAlt": "Pearl Padded Headband — unique product photograph"
+  },
+  {
+    "id": "HA017",
+    "name": "Luna Hair Pin",
+    "category": "Hair Accessories",
+    "price": 349,
+    "description": "Luna Hair Pin pairs blush pink tones with stainless steel for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-HA017.webp"
+    ],
+    "imageAlt": "Luna Hair Pin — unique product photograph"
+  },
+  {
+    "id": "HA018",
+    "name": "Butterfly Claw Clip",
+    "category": "Hair Accessories",
+    "price": 399,
+    "description": "Butterfly Claw Clip pairs pearl white tones with faux pearl for a tortoiseshell finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Tortoiseshell",
+    "images": [
+      "/assets/products/catalogue-HA018.webp"
+    ],
+    "imageAlt": "Butterfly Claw Clip — unique product photograph"
+  },
+  {
+    "id": "HA019",
+    "name": "Velvet Bow Barrette",
+    "category": "Hair Accessories",
+    "price": 449,
+    "description": "Velvet Bow Barrette pairs lavender tones with satin for a metallic finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Metallic",
+    "images": [
+      "/assets/products/catalogue-HA019.webp"
+    ],
+    "imageAlt": "Velvet Bow Barrette — unique product photograph"
+  },
+  {
+    "id": "HA020",
+    "name": "Golden Vine Comb",
+    "category": "Hair Accessories",
+    "price": 499,
+    "description": "Golden Vine Comb pairs rose gold tones with acrylic for a classic finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Classic",
+    "images": [
+      "/assets/products/catalogue-HA020.webp"
+    ],
+    "imageAlt": "Golden Vine Comb — unique product photograph"
+  },
+  {
+    "id": "HA021",
+    "name": "Rose Gold Snap Clips",
+    "category": "Hair Accessories",
+    "price": 549,
+    "description": "Rose Gold Snap Clips pairs gold tones with gold-plated alloy for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-HA021.webp"
+    ],
+    "imageAlt": "Rose Gold Snap Clips — unique product photograph"
+  },
+  {
+    "id": "HA022",
+    "name": "Petite Flower Claw",
+    "category": "Hair Accessories",
+    "price": 599,
+    "description": "Petite Flower Claw pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-HA022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-HA022.webp"
+    ],
+    "imageAlt": "Petite Flower Claw — unique product photograph"
+  },
+  {
+    "id": "HA023",
+    "name": "Sculpted Wave Clip",
+    "category": "Hair Accessories",
+    "price": 649,
+    "description": "Sculpted Wave Clip pairs pearl white tones with faux pearl for a marble finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Marble",
+    "images": [
+      "/assets/products/catalogue-HA023.webp"
+    ],
+    "imageAlt": "Sculpted Wave Clip — unique product photograph"
+  },
+  {
+    "id": "HA024",
+    "name": "Classic French Barrette",
+    "category": "Hair Accessories",
+    "price": 699,
+    "description": "Classic French Barrette pairs lavender tones with satin for a velvet finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Velvet",
+    "images": [
+      "/assets/products/catalogue-HA024.webp"
+    ],
+    "imageAlt": "Classic French Barrette — unique product photograph"
+  },
+  {
+    "id": "HA025",
+    "name": "Garden Party Headband",
+    "category": "Hair Accessories",
+    "price": 799,
+    "description": "Garden Party Headband pairs rose gold tones with acrylic for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-HA025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-HA025.webp"
+    ],
+    "imageAlt": "Garden Party Headband — unique product photograph"
+  },
+  {
+    "id": "BO001",
+    "name": "Satin Bow Tie",
+    "category": "Bows & Ribbons",
+    "price": 599,
+    "description": "Satin Bow Tie pairs gold tones with gold-plated alloy for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BO001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-BO001.webp"
+    ],
+    "imageAlt": "Satin Bow Tie — unique product photograph"
+  },
+  {
+    "id": "BO002",
+    "name": "Velvet Ribbon Wrap",
+    "category": "Bows & Ribbons",
+    "price": 649,
+    "description": "Velvet Ribbon Wrap pairs blush pink tones with stainless steel for a velvet finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Velvet",
+    "images": [
+      "/assets/products/catalogue-BO002.webp"
+    ],
+    "imageAlt": "Velvet Ribbon Wrap — unique product photograph"
+  },
+  {
+    "id": "BO003",
+    "name": "Petite Grosgrain Bow",
+    "category": "Bows & Ribbons",
+    "price": 699,
+    "description": "Petite Grosgrain Bow pairs pearl white tones with faux pearl for a grosgrain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Grosgrain",
+    "images": [
+      "/assets/products/catalogue-BO003.webp"
+    ],
+    "imageAlt": "Petite Grosgrain Bow — unique product photograph"
+  },
+  {
+    "id": "BO004",
+    "name": "Luxe Hair Bow",
+    "category": "Bows & Ribbons",
+    "price": 799,
+    "description": "Luxe Hair Bow pairs lavender tones with satin for a organza finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Organza",
+    "images": [
+      "/assets/products/catalogue-BO004.webp"
+    ],
+    "imageAlt": "Luxe Hair Bow — unique product photograph"
+  },
+  {
+    "id": "BO005",
+    "name": "Rosette Ribbon Clip",
+    "category": "Bows & Ribbons",
+    "price": 299,
+    "description": "Rosette Ribbon Clip pairs rose gold tones with acrylic for a rosette finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Rosette",
+    "images": [
+      "/assets/products/catalogue-BO005.webp"
+    ],
+    "imageAlt": "Rosette Ribbon Clip — unique product photograph"
+  },
+  {
+    "id": "BO006",
+    "name": "Dainty Ribbon Tie",
+    "category": "Bows & Ribbons",
+    "price": 349,
+    "description": "Dainty Ribbon Tie pairs gold tones with gold-plated alloy for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BO006.webp"
+    ],
+    "imageAlt": "Dainty Ribbon Tie — unique product photograph"
+  },
+  {
+    "id": "BO007",
+    "name": "Pearl Centre Bow",
+    "category": "Bows & Ribbons",
+    "price": 399,
+    "description": "Pearl Centre Bow pairs blush pink tones with stainless steel for a chiffon finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Chiffon",
+    "images": [
+      "/assets/products/catalogue-BO007.webp"
+    ],
+    "imageAlt": "Pearl Centre Bow — unique product photograph"
+  },
+  {
+    "id": "BO008",
+    "name": "Blush Silk Ribbon",
+    "category": "Bows & Ribbons",
+    "price": 449,
+    "description": "Blush Silk Ribbon pairs pearl white tones with faux pearl for a printed finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BO008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Printed",
+    "images": [
+      "/assets/products/catalogue-BO008.webp"
+    ],
+    "imageAlt": "Blush Silk Ribbon — unique product photograph"
+  },
+  {
+    "id": "BO009",
+    "name": "Classic Grosgrain Ribbon",
+    "category": "Bows & Ribbons",
+    "price": 499,
+    "description": "Classic Grosgrain Ribbon pairs lavender tones with satin for a lace finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Lace",
+    "images": [
+      "/assets/products/catalogue-BO009.webp"
+    ],
+    "imageAlt": "Classic Grosgrain Ribbon — unique product photograph"
+  },
+  {
+    "id": "BO010",
+    "name": "Dreamy Organza Bow",
+    "category": "Bows & Ribbons",
+    "price": 549,
+    "description": "Dreamy Organza Bow pairs rose gold tones with acrylic for a statement finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Statement",
+    "images": [
+      "/assets/products/catalogue-BO010.webp"
+    ],
+    "imageAlt": "Dreamy Organza Bow — unique product photograph"
+  },
+  {
+    "id": "BO011",
+    "name": "Double Loop Satin Bow",
+    "category": "Bows & Ribbons",
+    "price": 599,
+    "description": "Double Loop Satin Bow pairs gold tones with gold-plated alloy for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-BO011.webp"
+    ],
+    "imageAlt": "Double Loop Satin Bow — unique product photograph"
+  },
+  {
+    "id": "BO012",
+    "name": "Floral Print Ribbon",
+    "category": "Bows & Ribbons",
+    "price": 649,
+    "description": "Floral Print Ribbon pairs blush pink tones with stainless steel for a velvet finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Velvet",
+    "images": [
+      "/assets/products/catalogue-BO012.webp"
+    ],
+    "imageAlt": "Floral Print Ribbon — unique product photograph"
+  },
+  {
+    "id": "BO013",
+    "name": "Velvet Knot Bow",
+    "category": "Bows & Ribbons",
+    "price": 699,
+    "description": "Velvet Knot Bow pairs pearl white tones with faux pearl for a grosgrain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Grosgrain",
+    "images": [
+      "/assets/products/catalogue-BO013.webp"
+    ],
+    "imageAlt": "Velvet Knot Bow — unique product photograph"
+  },
+  {
+    "id": "BO014",
+    "name": "Crystal Trim Ribbon",
+    "category": "Bows & Ribbons",
+    "price": 799,
+    "description": "Crystal Trim Ribbon pairs lavender tones with satin for a organza finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Organza",
+    "images": [
+      "/assets/products/catalogue-BO014.webp"
+    ],
+    "imageAlt": "Crystal Trim Ribbon — unique product photograph"
+  },
+  {
+    "id": "BO015",
+    "name": "Mini Ballet Bow",
+    "category": "Bows & Ribbons",
+    "price": 299,
+    "description": "Mini Ballet Bow pairs rose gold tones with acrylic for a rosette finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BO015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Rosette",
+    "images": [
+      "/assets/products/catalogue-BO015.webp"
+    ],
+    "imageAlt": "Mini Ballet Bow — unique product photograph"
+  },
+  {
+    "id": "BO016",
+    "name": "Champagne Chiffon Bow",
+    "category": "Bows & Ribbons",
+    "price": 349,
+    "description": "Champagne Chiffon Bow pairs gold tones with gold-plated alloy for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BO016.webp"
+    ],
+    "imageAlt": "Champagne Chiffon Bow — unique product photograph"
+  },
+  {
+    "id": "BO017",
+    "name": "Butterfly Ribbon Tie",
+    "category": "Bows & Ribbons",
+    "price": 399,
+    "description": "Butterfly Ribbon Tie pairs blush pink tones with stainless steel for a chiffon finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Chiffon",
+    "images": [
+      "/assets/products/catalogue-BO017.webp"
+    ],
+    "imageAlt": "Butterfly Ribbon Tie — unique product photograph"
+  },
+  {
+    "id": "BO018",
+    "name": "Wide Satin Hair Ribbon",
+    "category": "Bows & Ribbons",
+    "price": 449,
+    "description": "Wide Satin Hair Ribbon pairs pearl white tones with faux pearl for a printed finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Printed",
+    "images": [
+      "/assets/products/catalogue-BO018.webp"
+    ],
+    "imageAlt": "Wide Satin Hair Ribbon — unique product photograph"
+  },
+  {
+    "id": "BO019",
+    "name": "Rosebud Bow Clip",
+    "category": "Bows & Ribbons",
+    "price": 499,
+    "description": "Rosebud Bow Clip pairs lavender tones with satin for a lace finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Lace",
+    "images": [
+      "/assets/products/catalogue-BO019.webp"
+    ],
+    "imageAlt": "Rosebud Bow Clip — unique product photograph"
+  },
+  {
+    "id": "BO020",
+    "name": "Lace Edge Ribbon",
+    "category": "Bows & Ribbons",
+    "price": 549,
+    "description": "Lace Edge Ribbon pairs rose gold tones with acrylic for a statement finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Statement",
+    "images": [
+      "/assets/products/catalogue-BO020.webp"
+    ],
+    "imageAlt": "Lace Edge Ribbon — unique product photograph"
+  },
+  {
+    "id": "BO021",
+    "name": "Polka Dot Bow",
+    "category": "Bows & Ribbons",
+    "price": 599,
+    "description": "Polka Dot Bow pairs gold tones with gold-plated alloy for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-BO021.webp"
+    ],
+    "imageAlt": "Polka Dot Bow — unique product photograph"
+  },
+  {
+    "id": "BO022",
+    "name": "Soft Tulle Ribbon",
+    "category": "Bows & Ribbons",
+    "price": 649,
+    "description": "Soft Tulle Ribbon pairs blush pink tones with stainless steel for a velvet finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BO022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Velvet",
+    "images": [
+      "/assets/products/catalogue-BO022.webp"
+    ],
+    "imageAlt": "Soft Tulle Ribbon — unique product photograph"
+  },
+  {
+    "id": "BO023",
+    "name": "Golden Thread Bow",
+    "category": "Bows & Ribbons",
+    "price": 699,
+    "description": "Golden Thread Bow pairs pearl white tones with faux pearl for a grosgrain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Grosgrain",
+    "images": [
+      "/assets/products/catalogue-BO023.webp"
+    ],
+    "imageAlt": "Golden Thread Bow — unique product photograph"
+  },
+  {
+    "id": "BO024",
+    "name": "Garden Bloom Ribbon",
+    "category": "Bows & Ribbons",
+    "price": 799,
+    "description": "Garden Bloom Ribbon pairs lavender tones with satin for a organza finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Organza",
+    "images": [
+      "/assets/products/catalogue-BO024.webp"
+    ],
+    "imageAlt": "Garden Bloom Ribbon — unique product photograph"
+  },
+  {
+    "id": "BO025",
+    "name": "Oversized Statement Bow",
+    "category": "Bows & Ribbons",
+    "price": 299,
+    "description": "Oversized Statement Bow pairs rose gold tones with acrylic for a rosette finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BO025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Rosette",
+    "images": [
+      "/assets/products/catalogue-BO025.webp"
+    ],
+    "imageAlt": "Oversized Statement Bow — unique product photograph"
+  },
+  {
+    "id": "CL001",
+    "name": "Evening Pearl Clutch",
+    "category": "Clutches",
+    "price": 649,
+    "description": "Evening Pearl Clutch pairs gold tones with gold-plated alloy for a quilted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-CL001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Quilted",
+    "images": [
+      "/assets/products/catalogue-CL001.webp"
+    ],
+    "imageAlt": "Evening Pearl Clutch — unique product photograph"
+  },
+  {
+    "id": "CL002",
+    "name": "Blush Envelope Clutch",
+    "category": "Clutches",
+    "price": 699,
+    "description": "Blush Envelope Clutch pairs blush pink tones with stainless steel for a envelope finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Envelope",
+    "images": [
+      "/assets/products/catalogue-CL002.webp"
+    ],
+    "imageAlt": "Blush Envelope Clutch — unique product photograph"
+  },
+  {
+    "id": "CL003",
+    "name": "Golden Frame Clutch",
+    "category": "Clutches",
+    "price": 799,
+    "description": "Golden Frame Clutch pairs pearl white tones with faux pearl for a frame finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Frame",
+    "images": [
+      "/assets/products/catalogue-CL003.webp"
+    ],
+    "imageAlt": "Golden Frame Clutch — unique product photograph"
+  },
+  {
+    "id": "CL004",
+    "name": "Petal Evening Pouch",
+    "category": "Clutches",
+    "price": 299,
+    "description": "Petal Evening Pouch pairs lavender tones with satin for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-CL004.webp"
+    ],
+    "imageAlt": "Petal Evening Pouch — unique product photograph"
+  },
+  {
+    "id": "CL005",
+    "name": "Satin Mini Clutch",
+    "category": "Clutches",
+    "price": 349,
+    "description": "Satin Mini Clutch pairs rose gold tones with acrylic for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-CL005.webp"
+    ],
+    "imageAlt": "Satin Mini Clutch — unique product photograph"
+  },
+  {
+    "id": "CL006",
+    "name": "Luna Chain Clutch",
+    "category": "Clutches",
+    "price": 399,
+    "description": "Luna Chain Clutch pairs gold tones with gold-plated alloy for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-CL006.webp"
+    ],
+    "imageAlt": "Luna Chain Clutch — unique product photograph"
+  },
+  {
+    "id": "CL007",
+    "name": "Soft Shine Box Clutch",
+    "category": "Clutches",
+    "price": 449,
+    "description": "Soft Shine Box Clutch pairs blush pink tones with stainless steel for a velvet finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Velvet",
+    "images": [
+      "/assets/products/catalogue-CL007.webp"
+    ],
+    "imageAlt": "Soft Shine Box Clutch — unique product photograph"
+  },
+  {
+    "id": "CL008",
+    "name": "Daisy Evening Bag",
+    "category": "Clutches",
+    "price": 499,
+    "description": "Daisy Evening Bag pairs pearl white tones with faux pearl for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-CL008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-CL008.webp"
+    ],
+    "imageAlt": "Daisy Evening Bag — unique product photograph"
+  },
+  {
+    "id": "CL009",
+    "name": "Rose Gold Frame Bag",
+    "category": "Clutches",
+    "price": 549,
+    "description": "Rose Gold Frame Bag pairs lavender tones with satin for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-CL009.webp"
+    ],
+    "imageAlt": "Rose Gold Frame Bag — unique product photograph"
+  },
+  {
+    "id": "CL010",
+    "name": "Classic Twist Clutch",
+    "category": "Clutches",
+    "price": 599,
+    "description": "Classic Twist Clutch pairs rose gold tones with acrylic for a evening finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Evening",
+    "images": [
+      "/assets/products/catalogue-CL010.webp"
+    ],
+    "imageAlt": "Classic Twist Clutch — unique product photograph"
+  },
+  {
+    "id": "CL011",
+    "name": "Quilted Pearl Bag",
+    "category": "Clutches",
+    "price": 649,
+    "description": "Quilted Pearl Bag pairs gold tones with gold-plated alloy for a quilted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Quilted",
+    "images": [
+      "/assets/products/catalogue-CL011.webp"
+    ],
+    "imageAlt": "Quilted Pearl Bag — unique product photograph"
+  },
+  {
+    "id": "CL012",
+    "name": "Velvet Bow Clutch",
+    "category": "Clutches",
+    "price": 699,
+    "description": "Velvet Bow Clutch pairs blush pink tones with stainless steel for a envelope finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Envelope",
+    "images": [
+      "/assets/products/catalogue-CL012.webp"
+    ],
+    "imageAlt": "Velvet Bow Clutch — unique product photograph"
+  },
+  {
+    "id": "CL013",
+    "name": "Crystal Kisslock Bag",
+    "category": "Clutches",
+    "price": 799,
+    "description": "Crystal Kisslock Bag pairs pearl white tones with faux pearl for a frame finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Frame",
+    "images": [
+      "/assets/products/catalogue-CL013.webp"
+    ],
+    "imageAlt": "Crystal Kisslock Bag — unique product photograph"
+  },
+  {
+    "id": "CL014",
+    "name": "Champagne Satin Pouch",
+    "category": "Clutches",
+    "price": 299,
+    "description": "Champagne Satin Pouch pairs lavender tones with satin for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-CL014.webp"
+    ],
+    "imageAlt": "Champagne Satin Pouch — unique product photograph"
+  },
+  {
+    "id": "CL015",
+    "name": "Floral Beaded Clutch",
+    "category": "Clutches",
+    "price": 349,
+    "description": "Floral Beaded Clutch pairs rose gold tones with acrylic for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-CL015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-CL015.webp"
+    ],
+    "imageAlt": "Floral Beaded Clutch — unique product photograph"
+  },
+  {
+    "id": "CL016",
+    "name": "Mini Crescent Bag",
+    "category": "Clutches",
+    "price": 399,
+    "description": "Mini Crescent Bag pairs gold tones with gold-plated alloy for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-CL016.webp"
+    ],
+    "imageAlt": "Mini Crescent Bag — unique product photograph"
+  },
+  {
+    "id": "CL017",
+    "name": "Blush Quilted Evening Bag",
+    "category": "Clutches",
+    "price": 449,
+    "description": "Blush Quilted Evening Bag pairs blush pink tones with stainless steel for a velvet finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Velvet",
+    "images": [
+      "/assets/products/catalogue-CL017.webp"
+    ],
+    "imageAlt": "Blush Quilted Evening Bag — unique product photograph"
+  },
+  {
+    "id": "CL018",
+    "name": "Pearl Handle Clutch",
+    "category": "Clutches",
+    "price": 499,
+    "description": "Pearl Handle Clutch pairs pearl white tones with faux pearl for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-CL018.webp"
+    ],
+    "imageAlt": "Pearl Handle Clutch — unique product photograph"
+  },
+  {
+    "id": "CL019",
+    "name": "Golden Knot Pouch",
+    "category": "Clutches",
+    "price": 549,
+    "description": "Golden Knot Pouch pairs lavender tones with satin for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-CL019.webp"
+    ],
+    "imageAlt": "Golden Knot Pouch — unique product photograph"
+  },
+  {
+    "id": "CL020",
+    "name": "Sculpted Shell Clutch",
+    "category": "Clutches",
+    "price": 599,
+    "description": "Sculpted Shell Clutch pairs rose gold tones with acrylic for a evening finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Evening",
+    "images": [
+      "/assets/products/catalogue-CL020.webp"
+    ],
+    "imageAlt": "Sculpted Shell Clutch — unique product photograph"
+  },
+  {
+    "id": "CL021",
+    "name": "Vintage Frame Bag",
+    "category": "Clutches",
+    "price": 649,
+    "description": "Vintage Frame Bag pairs gold tones with gold-plated alloy for a quilted finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Quilted",
+    "images": [
+      "/assets/products/catalogue-CL021.webp"
+    ],
+    "imageAlt": "Vintage Frame Bag — unique product photograph"
+  },
+  {
+    "id": "CL022",
+    "name": "Petite Party Pouch",
+    "category": "Clutches",
+    "price": 699,
+    "description": "Petite Party Pouch pairs blush pink tones with stainless steel for a envelope finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-CL022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Envelope",
+    "images": [
+      "/assets/products/catalogue-CL022.webp"
+    ],
+    "imageAlt": "Petite Party Pouch — unique product photograph"
+  },
+  {
+    "id": "CL023",
+    "name": "Luxe Ribbon Clutch",
+    "category": "Clutches",
+    "price": 799,
+    "description": "Luxe Ribbon Clutch pairs pearl white tones with faux pearl for a frame finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Frame",
+    "images": [
+      "/assets/products/catalogue-CL023.webp"
+    ],
+    "imageAlt": "Luxe Ribbon Clutch — unique product photograph"
+  },
+  {
+    "id": "CL024",
+    "name": "Starlight Box Bag",
+    "category": "Clutches",
+    "price": 299,
+    "description": "Starlight Box Bag pairs lavender tones with satin for a satin finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Satin",
+    "images": [
+      "/assets/products/catalogue-CL024.webp"
+    ],
+    "imageAlt": "Starlight Box Bag — unique product photograph"
+  },
+  {
+    "id": "CL025",
+    "name": "Garden Party Clutch",
+    "category": "Clutches",
+    "price": 349,
+    "description": "Garden Party Clutch pairs rose gold tones with acrylic for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-CL025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-CL025.webp"
+    ],
+    "imageAlt": "Garden Party Clutch — unique product photograph"
+  },
+  {
+    "id": "AN001",
+    "name": "Tiny Bell Anklet",
+    "category": "Anklets",
+    "price": 699,
+    "description": "Tiny Bell Anklet pairs gold tones with gold-plated alloy for a chain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-AN001.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Chain",
+    "images": [
+      "/assets/products/catalogue-AN001.webp"
+    ],
+    "imageAlt": "Tiny Bell Anklet — unique product photograph"
+  },
+  {
+    "id": "AN002",
+    "name": "Pearl Beach Anklet",
+    "category": "Anklets",
+    "price": 799,
+    "description": "Pearl Beach Anklet pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN002.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-AN002.webp"
+    ],
+    "imageAlt": "Pearl Beach Anklet — unique product photograph"
+  },
+  {
+    "id": "AN003",
+    "name": "Golden Wave Anklet",
+    "category": "Anklets",
+    "price": 299,
+    "description": "Golden Wave Anklet pairs pearl white tones with faux pearl for a charm finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN003.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Charm",
+    "images": [
+      "/assets/products/catalogue-AN003.webp"
+    ],
+    "imageAlt": "Golden Wave Anklet — unique product photograph"
+  },
+  {
+    "id": "AN004",
+    "name": "Daisy Chain Anklet",
+    "category": "Anklets",
+    "price": 349,
+    "description": "Daisy Chain Anklet pairs lavender tones with satin for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN004.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-AN004.webp"
+    ],
+    "imageAlt": "Daisy Chain Anklet — unique product photograph"
+  },
+  {
+    "id": "AN005",
+    "name": "Heart Link Anklet",
+    "category": "Anklets",
+    "price": 399,
+    "description": "Heart Link Anklet pairs rose gold tones with acrylic for a shell finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN005.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Shell",
+    "images": [
+      "/assets/products/catalogue-AN005.webp"
+    ],
+    "imageAlt": "Heart Link Anklet — unique product photograph"
+  },
+  {
+    "id": "AN006",
+    "name": "Summer Glow Anklet",
+    "category": "Anklets",
+    "price": 449,
+    "description": "Summer Glow Anklet pairs gold tones with gold-plated alloy for a layered finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN006.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Layered",
+    "images": [
+      "/assets/products/catalogue-AN006.webp"
+    ],
+    "imageAlt": "Summer Glow Anklet — unique product photograph"
+  },
+  {
+    "id": "AN007",
+    "name": "Shell Charm Anklet",
+    "category": "Anklets",
+    "price": 499,
+    "description": "Shell Charm Anklet pairs blush pink tones with stainless steel for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN007.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-AN007.webp"
+    ],
+    "imageAlt": "Shell Charm Anklet — unique product photograph"
+  },
+  {
+    "id": "AN008",
+    "name": "Dainty Dot Anklet",
+    "category": "Anklets",
+    "price": 549,
+    "description": "Dainty Dot Anklet pairs pearl white tones with faux pearl for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-AN008.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-AN008.webp"
+    ],
+    "imageAlt": "Dainty Dot Anklet — unique product photograph"
+  },
+  {
+    "id": "AN009",
+    "name": "Luna Anklet Chain",
+    "category": "Anklets",
+    "price": 599,
+    "description": "Luna Anklet Chain pairs lavender tones with satin for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN009.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-AN009.webp"
+    ],
+    "imageAlt": "Luna Anklet Chain — unique product photograph"
+  },
+  {
+    "id": "AN010",
+    "name": "Twinkle Pearl Anklet",
+    "category": "Anklets",
+    "price": 649,
+    "description": "Twinkle Pearl Anklet pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN010.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-AN010.webp"
+    ],
+    "imageAlt": "Twinkle Pearl Anklet — unique product photograph"
+  },
+  {
+    "id": "AN011",
+    "name": "Butterfly Foot Chain",
+    "category": "Anklets",
+    "price": 699,
+    "description": "Butterfly Foot Chain pairs gold tones with gold-plated alloy for a chain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN011.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Chain",
+    "images": [
+      "/assets/products/catalogue-AN011.webp"
+    ],
+    "imageAlt": "Butterfly Foot Chain — unique product photograph"
+  },
+  {
+    "id": "AN012",
+    "name": "Rose Gold Bead Anklet",
+    "category": "Anklets",
+    "price": 799,
+    "description": "Rose Gold Bead Anklet pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN012.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-AN012.webp"
+    ],
+    "imageAlt": "Rose Gold Bead Anklet — unique product photograph"
+  },
+  {
+    "id": "AN013",
+    "name": "Seashell Strand Anklet",
+    "category": "Anklets",
+    "price": 299,
+    "description": "Seashell Strand Anklet pairs pearl white tones with faux pearl for a charm finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN013.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Charm",
+    "images": [
+      "/assets/products/catalogue-AN013.webp"
+    ],
+    "imageAlt": "Seashell Strand Anklet — unique product photograph"
+  },
+  {
+    "id": "AN014",
+    "name": "Golden Clover Anklet",
+    "category": "Anklets",
+    "price": 349,
+    "description": "Golden Clover Anklet pairs lavender tones with satin for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN014.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-AN014.webp"
+    ],
+    "imageAlt": "Golden Clover Anklet — unique product photograph"
+  },
+  {
+    "id": "AN015",
+    "name": "Crystal Drop Anklet",
+    "category": "Anklets",
+    "price": 399,
+    "description": "Crystal Drop Anklet pairs rose gold tones with acrylic for a shell finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-AN015.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Shell",
+    "images": [
+      "/assets/products/catalogue-AN015.webp"
+    ],
+    "imageAlt": "Crystal Drop Anklet — unique product photograph"
+  },
+  {
+    "id": "AN016",
+    "name": "Barefoot Pearl Chain",
+    "category": "Anklets",
+    "price": 449,
+    "description": "Barefoot Pearl Chain pairs gold tones with gold-plated alloy for a layered finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN016.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Layered",
+    "images": [
+      "/assets/products/catalogue-AN016.webp"
+    ],
+    "imageAlt": "Barefoot Pearl Chain — unique product photograph"
+  },
+  {
+    "id": "AN017",
+    "name": "Sunbeam Anklet",
+    "category": "Anklets",
+    "price": 499,
+    "description": "Sunbeam Anklet pairs blush pink tones with stainless steel for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN017.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-AN017.webp"
+    ],
+    "imageAlt": "Sunbeam Anklet — unique product photograph"
+  },
+  {
+    "id": "AN018",
+    "name": "Petite Star Anklet",
+    "category": "Anklets",
+    "price": 549,
+    "description": "Petite Star Anklet pairs pearl white tones with faux pearl for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN018.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-AN018.webp"
+    ],
+    "imageAlt": "Petite Star Anklet — unique product photograph"
+  },
+  {
+    "id": "AN019",
+    "name": "Ocean Charm Anklet",
+    "category": "Anklets",
+    "price": 599,
+    "description": "Ocean Charm Anklet pairs lavender tones with satin for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN019.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-AN019.webp"
+    ],
+    "imageAlt": "Ocean Charm Anklet — unique product photograph"
+  },
+  {
+    "id": "AN020",
+    "name": "Vintage Coin Anklet",
+    "category": "Anklets",
+    "price": 649,
+    "description": "Vintage Coin Anklet pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN020.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-AN020.webp"
+    ],
+    "imageAlt": "Vintage Coin Anklet — unique product photograph"
+  },
+  {
+    "id": "AN021",
+    "name": "Blush Gem Anklet",
+    "category": "Anklets",
+    "price": 699,
+    "description": "Blush Gem Anklet pairs gold tones with gold-plated alloy for a chain finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN021.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Chain",
+    "images": [
+      "/assets/products/catalogue-AN021.webp"
+    ],
+    "imageAlt": "Blush Gem Anklet — unique product photograph"
+  },
+  {
+    "id": "AN022",
+    "name": "Double Layer Anklet",
+    "category": "Anklets",
+    "price": 799,
+    "description": "Double Layer Anklet pairs blush pink tones with stainless steel for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-AN022.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-AN022.webp"
+    ],
+    "imageAlt": "Double Layer Anklet — unique product photograph"
+  },
+  {
+    "id": "AN023",
+    "name": "Delicate Rope Anklet",
+    "category": "Anklets",
+    "price": 299,
+    "description": "Delicate Rope Anklet pairs pearl white tones with faux pearl for a charm finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN023.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Charm",
+    "images": [
+      "/assets/products/catalogue-AN023.webp"
+    ],
+    "imageAlt": "Delicate Rope Anklet — unique product photograph"
+  },
+  {
+    "id": "AN024",
+    "name": "Garden Bloom Anklet",
+    "category": "Anklets",
+    "price": 349,
+    "description": "Garden Bloom Anklet pairs lavender tones with satin for a beaded finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN024.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Beaded",
+    "images": [
+      "/assets/products/catalogue-AN024.webp"
+    ],
+    "imageAlt": "Garden Bloom Anklet — unique product photograph"
+  },
+  {
+    "id": "AN025",
+    "name": "Little Love Anklet",
+    "category": "Anklets",
+    "price": 399,
+    "description": "Little Love Anklet pairs rose gold tones with acrylic for a shell finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-AN025.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Shell",
+    "images": [
+      "/assets/products/catalogue-AN025.webp"
+    ],
+    "imageAlt": "Little Love Anklet — unique product photograph"
+  },
+  {
+    "id": "BR001-02",
+    "name": "Daisy Bloom Brooch",
+    "category": "Brooches & Charms",
+    "price": 799,
+    "description": "Daisy Bloom Brooch pairs gold tones with gold-plated alloy for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": 12,
+    "newArrival": true,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BR001-02.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-BR001-02.webp"
+    ],
+    "imageAlt": "Daisy Bloom Brooch — unique product photograph"
+  },
+  {
+    "id": "BR002-02",
+    "name": "Butterfly Wing Charm",
+    "category": "Brooches & Charms",
+    "price": 299,
+    "description": "Butterfly Wing Charm pairs blush pink tones with stainless steel for a butterfly finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 9,
+    "rating": 4.3,
+    "reviews": 15,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR002-02.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Butterfly",
+    "images": [
+      "/assets/products/catalogue-BR002-02.webp"
+    ],
+    "imageAlt": "Butterfly Wing Charm — unique product photograph"
+  },
+  {
+    "id": "BR003-02",
+    "name": "Pearl Star Brooch",
+    "category": "Brooches & Charms",
+    "price": 349,
+    "description": "Pearl Star Brooch pairs pearl white tones with faux pearl for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 10,
+    "rating": 4.4,
+    "reviews": 18,
+    "newArrival": true,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR003-02.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BR003-02.webp"
+    ],
+    "imageAlt": "Pearl Star Brooch — unique product photograph"
+  },
+  {
+    "id": "BR004-02",
+    "name": "Golden Heart Pin",
+    "category": "Brooches & Charms",
+    "price": 399,
+    "description": "Golden Heart Pin pairs lavender tones with satin for a enamel finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 11,
+    "rating": 4.5,
+    "reviews": 21,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR004-02.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Enamel",
+    "images": [
+      "/assets/products/catalogue-BR004-02.webp"
+    ],
+    "imageAlt": "Golden Heart Pin — unique product photograph"
+  },
+  {
+    "id": "BR005-02",
+    "name": "Petal Enamel Brooch",
+    "category": "Brooches & Charms",
+    "price": 449,
+    "description": "Petal Enamel Brooch pairs rose gold tones with acrylic for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 12,
+    "rating": 4.6,
+    "reviews": 24,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR005-02.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-BR005-02.webp"
+    ],
+    "imageAlt": "Petal Enamel Brooch — unique product photograph"
+  },
+  {
+    "id": "BR006-02",
+    "name": "Moon Charm Pendant",
+    "category": "Brooches & Charms",
+    "price": 499,
+    "description": "Moon Charm Pendant pairs gold tones with gold-plated alloy for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 13,
+    "rating": 4.7,
+    "reviews": 27,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR006-02.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-BR006-02.webp"
+    ],
+    "imageAlt": "Moon Charm Pendant — unique product photograph"
+  },
+  {
+    "id": "BR007-02",
+    "name": "Little Bee Brooch",
+    "category": "Brooches & Charms",
+    "price": 549,
+    "description": "Little Bee Brooch pairs blush pink tones with stainless steel for a vintage finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 14,
+    "rating": 4.8,
+    "reviews": 30,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR007-02.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Vintage",
+    "images": [
+      "/assets/products/catalogue-BR007-02.webp"
+    ],
+    "imageAlt": "Little Bee Brooch — unique product photograph"
+  },
+  {
+    "id": "BR008-02",
+    "name": "Bow Crystal Pin",
+    "category": "Brooches & Charms",
+    "price": 599,
+    "description": "Bow Crystal Pin pairs pearl white tones with faux pearl for a bow finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 15,
+    "rating": 4.9,
+    "reviews": 33,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BR008-02.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Bow",
+    "images": [
+      "/assets/products/catalogue-BR008-02.webp"
+    ],
+    "imageAlt": "Bow Crystal Pin — unique product photograph"
+  },
+  {
+    "id": "BR009-02",
+    "name": "Crystal Leaf Brooch",
+    "category": "Brooches & Charms",
+    "price": 649,
+    "description": "Crystal Leaf Brooch pairs lavender tones with satin for a nature finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 16,
+    "rating": 4.2,
+    "reviews": 36,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR009-02.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Nature",
+    "images": [
+      "/assets/products/catalogue-BR009-02.webp"
+    ],
+    "imageAlt": "Crystal Leaf Brooch — unique product photograph"
+  },
+  {
+    "id": "BR010-02",
+    "name": "Lucky Clover Charm",
+    "category": "Brooches & Charms",
+    "price": 699,
+    "description": "Lucky Clover Charm pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 17,
+    "rating": 4.3,
+    "reviews": 39,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR010-02.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-BR010-02.webp"
+    ],
+    "imageAlt": "Lucky Clover Charm — unique product photograph"
+  },
+  {
+    "id": "BR011-02",
+    "name": "Rosebud Lapel Pin",
+    "category": "Brooches & Charms",
+    "price": 799,
+    "description": "Rosebud Lapel Pin pairs gold tones with gold-plated alloy for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 18,
+    "rating": 4.4,
+    "reviews": 42,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR011-02.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-BR011-02.webp"
+    ],
+    "imageAlt": "Rosebud Lapel Pin — unique product photograph"
+  },
+  {
+    "id": "BR012-02",
+    "name": "Celestial Star Charm",
+    "category": "Brooches & Charms",
+    "price": 299,
+    "description": "Celestial Star Charm pairs blush pink tones with stainless steel for a butterfly finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 19,
+    "rating": 4.5,
+    "reviews": 45,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR012-02.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Butterfly",
+    "images": [
+      "/assets/products/catalogue-BR012-02.webp"
+    ],
+    "imageAlt": "Celestial Star Charm — unique product photograph"
+  },
+  {
+    "id": "BR013-02",
+    "name": "Vintage Pearl Brooch",
+    "category": "Brooches & Charms",
+    "price": 349,
+    "description": "Vintage Pearl Brooch pairs pearl white tones with faux pearl for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 48,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR013-02.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BR013-02.webp"
+    ],
+    "imageAlt": "Vintage Pearl Brooch — unique product photograph"
+  },
+  {
+    "id": "BR014-02",
+    "name": "Golden Dragonfly Pin",
+    "category": "Brooches & Charms",
+    "price": 399,
+    "description": "Golden Dragonfly Pin pairs lavender tones with satin for a enamel finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 21,
+    "rating": 4.7,
+    "reviews": 51,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR014-02.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Enamel",
+    "images": [
+      "/assets/products/catalogue-BR014-02.webp"
+    ],
+    "imageAlt": "Golden Dragonfly Pin — unique product photograph"
+  },
+  {
+    "id": "BR015-02",
+    "name": "Blush Flower Charm",
+    "category": "Brooches & Charms",
+    "price": 449,
+    "description": "Blush Flower Charm pairs rose gold tones with acrylic for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 22,
+    "rating": 4.8,
+    "reviews": 54,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BR015-02.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-BR015-02.webp"
+    ],
+    "imageAlt": "Blush Flower Charm — unique product photograph"
+  },
+  {
+    "id": "BR016-02",
+    "name": "Ribbon Bow Brooch",
+    "category": "Brooches & Charms",
+    "price": 499,
+    "description": "Ribbon Bow Brooch pairs gold tones with gold-plated alloy for a crystal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 23,
+    "rating": 4.9,
+    "reviews": 57,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR016-02.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Crystal",
+    "images": [
+      "/assets/products/catalogue-BR016-02.webp"
+    ],
+    "imageAlt": "Ribbon Bow Brooch — unique product photograph"
+  },
+  {
+    "id": "BR017-02",
+    "name": "Sunburst Lapel Pin",
+    "category": "Brooches & Charms",
+    "price": 549,
+    "description": "Sunburst Lapel Pin pairs blush pink tones with stainless steel for a vintage finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 24,
+    "rating": 4.2,
+    "reviews": 60,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR017-02.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Vintage",
+    "images": [
+      "/assets/products/catalogue-BR017-02.webp"
+    ],
+    "imageAlt": "Sunburst Lapel Pin — unique product photograph"
+  },
+  {
+    "id": "BR018-02",
+    "name": "Tiny Heart Charm",
+    "category": "Brooches & Charms",
+    "price": 599,
+    "description": "Tiny Heart Charm pairs pearl white tones with faux pearl for a bow finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 25,
+    "rating": 4.3,
+    "reviews": 63,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR018-02.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Bow",
+    "images": [
+      "/assets/products/catalogue-BR018-02.webp"
+    ],
+    "imageAlt": "Tiny Heart Charm — unique product photograph"
+  },
+  {
+    "id": "BR019-02",
+    "name": "Garden Butterfly Brooch",
+    "category": "Brooches & Charms",
+    "price": 649,
+    "description": "Garden Butterfly Brooch pairs lavender tones with satin for a nature finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 8,
+    "rating": 4.4,
+    "reviews": 66,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR019-02.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Nature",
+    "images": [
+      "/assets/products/catalogue-BR019-02.webp"
+    ],
+    "imageAlt": "Garden Butterfly Brooch — unique product photograph"
+  },
+  {
+    "id": "BR020-02",
+    "name": "Sculpted Shell Pin",
+    "category": "Brooches & Charms",
+    "price": 699,
+    "description": "Sculpted Shell Pin pairs rose gold tones with acrylic for a minimal finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 9,
+    "rating": 4.5,
+    "reviews": 69,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR020-02.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Minimal",
+    "images": [
+      "/assets/products/catalogue-BR020-02.webp"
+    ],
+    "imageAlt": "Sculpted Shell Pin — unique product photograph"
+  },
+  {
+    "id": "BR021-02",
+    "name": "Petite Daisy Charm",
+    "category": "Brooches & Charms",
+    "price": 799,
+    "description": "Petite Daisy Charm pairs gold tones with gold-plated alloy for a floral finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Gold-plated alloy",
+    "color": "Gold",
+    "stock": 10,
+    "rating": 4.6,
+    "reviews": 72,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR021-02.webp",
+    "colors": [
+      "Gold"
+    ],
+    "pattern": "Floral",
+    "images": [
+      "/assets/products/catalogue-BR021-02.webp"
+    ],
+    "imageAlt": "Petite Daisy Charm — unique product photograph"
+  },
+  {
+    "id": "BR022-02",
+    "name": "Luna Moon Brooch",
+    "category": "Brooches & Charms",
+    "price": 299,
+    "description": "Luna Moon Brooch pairs blush pink tones with stainless steel for a butterfly finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Stainless steel",
+    "color": "Blush Pink",
+    "stock": 11,
+    "rating": 4.7,
+    "reviews": 75,
+    "newArrival": false,
+    "bestSeller": true,
+    "image": "/assets/products/catalogue-BR022-02.webp",
+    "colors": [
+      "Blush Pink"
+    ],
+    "pattern": "Butterfly",
+    "images": [
+      "/assets/products/catalogue-BR022-02.webp"
+    ],
+    "imageAlt": "Luna Moon Brooch — unique product photograph"
+  },
+  {
+    "id": "BR023-02",
+    "name": "Crystal Vine Pin",
+    "category": "Brooches & Charms",
+    "price": 349,
+    "description": "Crystal Vine Pin pairs pearl white tones with faux pearl for a pearl finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Faux pearl",
+    "color": "Pearl White",
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 78,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR023-02.webp",
+    "colors": [
+      "Pearl White"
+    ],
+    "pattern": "Pearl",
+    "images": [
+      "/assets/products/catalogue-BR023-02.webp"
+    ],
+    "imageAlt": "Crystal Vine Pin — unique product photograph"
+  },
+  {
+    "id": "BR024-02",
+    "name": "Golden Bee Charm",
+    "category": "Brooches & Charms",
+    "price": 399,
+    "description": "Golden Bee Charm pairs lavender tones with satin for a enamel finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Satin",
+    "color": "Lavender",
+    "stock": 13,
+    "rating": 4.9,
+    "reviews": 81,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR024-02.webp",
+    "colors": [
+      "Lavender"
+    ],
+    "pattern": "Enamel",
+    "images": [
+      "/assets/products/catalogue-BR024-02.webp"
+    ],
+    "imageAlt": "Golden Bee Charm — unique product photograph"
+  },
+  {
+    "id": "BR025-02",
+    "name": "Iris Bloom Brooch",
+    "category": "Brooches & Charms",
+    "price": 449,
+    "description": "Iris Bloom Brooch pairs rose gold tones with acrylic for a celestial finish. A thoughtful little accent for everyday outfits, celebrations and gifting.",
+    "material": "Acrylic",
+    "color": "Rose Gold",
+    "stock": 14,
+    "rating": 4.2,
+    "reviews": 84,
+    "newArrival": false,
+    "bestSeller": false,
+    "image": "/assets/products/catalogue-BR025-02.webp",
+    "colors": [
+      "Rose Gold"
+    ],
+    "pattern": "Celestial",
+    "images": [
+      "/assets/products/catalogue-BR025-02.webp"
+    ],
+    "imageAlt": "Iris Bloom Brooch — unique product photograph"
+  }
+]
